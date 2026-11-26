@@ -5,12 +5,12 @@ const ProgramSection = () => {
   const inclusions = [
     "Štýlové a pohodlné ubytovanie\n",
     "Denné ranné a večerné jogové lekcie",
-    "Vedená meditácia a dychové cvičenia",
-    "Tri ajurvédské alebo rastlinné jedlá denne",
-    "Wellness",
+    "Vedené meditácie a dychové cvičenia",
+    "Strava (líši sa podľa destinácie) ",
+    "Doprava ",
     "Workshopy zamerané na osobný rast",
-    "Kurátorované výlety do prírody",
-    "Letiskové transfery\n"
+    "Kurátorované výlety",
+    "Letenky a letiskové transfery"
   ];
 
 
@@ -21,13 +21,13 @@ const ProgramSection = () => {
           {/* Content */}
           <div>
             <p className="text-primary uppercase tracking-[0.2em] text-sm mb-4 font-sans">
-              Čo je zahrnuté
+              
             </p>
             <h2 className="font-serif text-4xl md:text-5xl text-foreground mb-6">
-              Všetko čo potrebujete na oddych
+              Čo je zahrnuté v cene pobytu
             </h2>
             <p className="text-muted-foreground text-lg mb-10 leading-relaxed">
-              Každý pobyt zahŕňa rovnako starostlivo zostavený zážitok. Od chvíle príchodu jednoducho buďte prítomní. Práca s telom, mysľou a emóciami, pestovanie spokojnosti a stability v každodennom živote, je pozvánkou návratu k sebe.
+              
             
             </p>
             
