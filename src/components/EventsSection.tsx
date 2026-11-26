@@ -20,13 +20,13 @@ const EventsSection = () => {
       <div className="container max-w-6xl mx-auto px-6">
         <div className="text-center mb-16">
           <p className="text-primary uppercase tracking-[0.2em] text-sm mb-4 font-sans">
-            Pobyty 2026 / 2027
+            POBYTY 2027 / 2028
           </p>
           <h2 className="font-serif text-4xl md:text-5xl text-foreground mb-6">
             Vyberte si svoju cestu
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto leading-relaxed">
-            Sedem jedinečných destinácií, jeden transformačný zážitok. Všetky pobyty zahŕňajú ubytovanie, dennú jogu a meditáciu, workshopy, organické jedlá a unikátne zážitky.
+            Jedinečné destinácie, skvelé zážitky, príjemná spoločnosť, rozšírenie obzorov a  načerpanie nových síl. 
           </p>
         </div>
 

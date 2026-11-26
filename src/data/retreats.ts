@@ -130,10 +130,10 @@ Náš butikový eko-lodge kladie dôraz na udržateľnosť a spojenie s prírodn
     tagline: "ALPSKÝ RELAX",
     location: "Haute-Alpes",
     country: "Francúzsko",
-    dates: "Júl 2027\u00a0",
-    price: 1800,
+    dates: "11.-18. júl 2027\u00a0",
+    price: 1500,
     spotsLeft: 12,
-    highlights: ["Levanduľové polia", "Horská príroda", "Alpské jazerá"],
+    highlights: ["Levanduľové polia", "Horská príroda", "Art de vivre"],
     description: `Objavte čaro francúzskej Provence vo vysokohorskom prostredí regiónu Haute-Alpes. 8-nočný pobyt vás zavedie do krajiny, kde sa levanduľové polia stretávajú s majestátnymi alpskými štítmi a krištáľovo čistými jazerami.
 
 Každý deň začneme rannou jogovou praxou s výhľadom na hory, po ktorej nasledujú prechádzky v prírode, meditácie pri jazerách a workshopy v atmosfére autentickej provensálskej dediny.
@@ -258,7 +258,7 @@ Villa Lucilla sa nachádza v tichej časti Protarasu (Anthorina Gardens), len kr
     tagline: "Tatranská harmónia",
     location: "Krpáčovo",
     country: "Slovensko",
-    dates: "11. – 14. september 2026",
+    dates: "'27. – 30. máj 2027",
     price: 420,
     spotsLeft: 0,
     highlights: ["Koliba pri jazere", "Paddleboarding", "Sauna a wellness"],
@@ -462,7 +462,7 @@ Program je navrhnutý s dôrazom na rovnováhu medzi spoločným časom a priest
     tagline: "Malebné Podpoľanie",
     location: "Blatinka, Podpoľanie",
     country: "Slovensko",
-    dates: "13. – 15. augusta 2027",
+    dates: "20.-22. augusta 2027",
     price: 300,
     spotsLeft: 10,
     highlights: ["Etikoterapia", "Bazén", "Krása Podpoľania"],
@@ -512,7 +512,7 @@ Veľkou podporou pri našej práci je krásne prostredie Podpoľania. Sme v lone
     tagline: "Po stopách archanjela Michaela",
     location: "Monte Sant'Angelo, Gargano",
     country: "Taliansko",
-    dates: "Máj 2027\u00a0",
+    dates: "\u00a013.-19 . september 2027\u00a0",
     price: 900,
     spotsLeft: 10,
     highlights: [
