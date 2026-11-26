@@ -10,10 +10,10 @@ const AboutSection = () => {
             Naša filozofia
           </p>
           <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl text-foreground mb-6">
-            Cesta do vnútra
+            Cesta k sebe
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto leading-relaxed">
-            Toto je pozvánka spomaliť, hlboko sa nadýchnuť a znovu objaviť náš zdroj radosti.
+            Toto je pozvánka na veľké dobrodružstvo znovu objaviť náš zdroj radosti.
           </p>
         </div>
         

@@ -13,8 +13,8 @@ const DailyProgramSection = () => {
             Program dňa
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto leading-relaxed">
-            Rytmus dňa, ktorý vás jemne prevedie od ranného prebudenia
-            cez vedomý odpočinok až po hlbokú večernú regeneráciu.
+            Každý deň je originálny, neopakovateľný.
+            {"\n"}Z našej pestrej ponuky si ale vyberáte vy, podľa vašej chuti.
           </p>
         </div>
 
@@ -23,20 +23,20 @@ const DailyProgramSection = () => {
           <TimelineCard
             icon={<Sunrise className="w-8 h-8" />}
             time="Ráno"
-            title="Hathajoga"
-            description="Začnite deň so svitaním. Hathajoga, pranajána a meditácia pre prebudenie tela aj mysle."
+            title="Naladenie"
+            description="hathajoga, pranajána, meditácia, prechádzka, východ slnka, spoločné raňajky "
           />
           <TimelineCard
             icon={<Sun className="w-8 h-8" />}
             time="Popoludnie"
-            title="Objavovanie a relax"
-            description="Prechádzky v prírode, ajurvédske jedlá, sauna,  bazén a workshopy osobného rastu. "
+            title="Objavovanie"
+            description="výlety a návštevy inšpiratívnych miest, kúpanie sa, gastronomické zážitky, workshopy "
           />
           <TimelineCard
             icon={<Moon className="w-8 h-8" />}
             time="Večer"
-            title="Regeneračná prax"
-            description="Jemné večerné lekcie jogy, dychu a relaxácie pre hlboký a regeneračný spánok."
+            title="Relaxácia"
+            description="večerné lekcie jogy, funkčné dýchanie, masáže, relaxácie pre regeneračný spánok"
           />
         </div>
       </div>
