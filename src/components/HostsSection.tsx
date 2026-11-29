@@ -29,7 +29,7 @@ const HostsSection = () => {
               Tešíme sa na spoločný čas s vami. Každý pobyt pripravujeme s láskou,
               pozornosťou a otvoreným srdcom – aby ste sa pri nás cítili
               v bezpečí, prirodzene a uvolnene. Spolu vytvárame priestor, kde má každý z vás možnosť rásť vlastným tempom, bez potreby predchádzajúcich znalostí.{"\u00a0"}
-              <br />
+              {"\n"}
               <br />
               <br />
               V prípade záujmu, dostane každý účastník možnosť osobnej etikoterapeutickej konzultácie v cene pobytu.
