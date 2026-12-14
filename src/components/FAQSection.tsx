@@ -17,7 +17,7 @@ const faqs = [
   },
   {
     question: "Čo nie je zahrnuté v cene pobytu?",
-    answer: "Obedy a večere nie sú zahrnuté vo všetkých pobytoch. Cena tiež nepokrýva cestovné poistenie, víza do Indie a dopravu na miesto odletu a príletu (Bratislava, Vieden).\u00a0",
+    answer: "Obedy a večere nie sú zahrnuté vo všetkých pobytoch. Cena tiež nepokrýva cestovné poistenie, víza do Indie a dopravu na miesto odletu a príletu (Bratislava, Vieden). S vybavením vízpvej povinnosti vám rady pomôžeme.\u00a0",
   },
   {
     question: "Potrebujem predchádzajúce skúsenosti s jogou?",
