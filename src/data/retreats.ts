@@ -432,7 +432,7 @@ Pobyt si môžete objednať najneskôr do 31. mája 2027.
     dates: "29. decembra – 9. januára 2028",
     price: 2250,
     spotsLeft: 10,
-    highlights: ["Posvätná hora Arunáčala", "Učenie Ramanu Maharišiho", "Púť okolo Arunáčaly"],
+    highlights: ["Očista", "Učenie Ramanu Maharišiho", "Púť okolo posvätnej hory Arunáčaly"],
     description: `Tiruvannamalai, posvätné mesto na juhu Indie, ležiace na úpätí hory Arunáčala, patrí k najvýznamnejším duchovným centrám Indie. Už po stáročia priťahuje ľudí, ktorí hľadajú odpovede na otázky o podstate ľudskej existencie. Práve tu žil a pôsobil jeden z najvýznamnejších duchovných učiteľov minulého storočia, Ramana Mahariši, ktorého učenie vychádza z jednoduchej, no nesmierne hlbokej otázky: Kto som?
 
 Arunáčala je v hinduistickej tradícii považovaná za manifestáciu boha Šivu, ktorý sa práve na tomto mieste zjavil v podobe nekonečného stĺpa ohňa, ktorého začiatok ani koniec nedokázali nájsť ani samotní bohovia. Arunáčala je dodnes uctievaná ako symbol poznania a svetla, ktoré rozpúšťa nevedomosť. Pútnici z celého sveta sem prichádzajú, aby v meditácii, modlitbe či počas tradičného štrnásť kilometrového putovania okolo posvätnej hory nachádzali hlbšie spojenie so sebou samými.
