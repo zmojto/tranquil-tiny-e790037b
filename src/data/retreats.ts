@@ -140,14 +140,14 @@ Tento slnkom zaliaty kraj očarí svojou rozmanitosťou. Môžete si vybrať. N�
 Dovolenka na francúzskom juhu ale predovšetkým chutí. Na miestnych trhoch, le marché, si príde na svoje každý. Nepreberné množstvo lokálneho ovocia a zeleniny, olivy na všetky spôsoby, syry... francúzi ich vraj majú 365 druhov, na každý deň v roku jeden. Na juhu však musíte ochutnať Picodon - malý okrúhly kozí syr, typický  pre tento región.  Priamo na trhu si môžete kúpiť čerstvo uvarenú paellu  či ratatouille. A po trhu samozrejme do baru, ako to robia miestni. Porozprávať sa so susedmi, pri chutnej káve prebrať novinky 😊.
 
 
-viete že:
 
 
-•⁠  ⁠…v tomto kúte Francúzska nájdete až 13 z najkrajších dedín krajiny? Oblasti La Drôme a Vaucluse sú domovom trinástich dedín zapísaných na oficiálnom zozname Les Plus Beaux Villages de France – od okrového Roussillonu až po zámocký Grignan.
-•⁠  ⁠…v Avignone stojí najväčší gotický palác v Európe? Monumentálny Pápežský palác má rozlohu zodpovedajúcu približne štyrom gotickým katedrálam a v meste Crest v Drôme sa zas týči najvyššia stredoveká veža (donjon) vo Francúzsku s výškou 52 metrov.
+
+Veľkosť skupiny je 12 osôb.
+V cene je zahrnuté ubytovanie vo vile s bazénom, s raňajkami, letenky, transfer z letiska vo Francúzsku, miestna doprava, organizácia a v prípade záujmu individuálne konzultácie (etikoterapia, funkčné dýchanie, joga). 
+V cene nie je zahrnuté transfer na letisko do Viedne, cestovné poistenie, obedy a večere.  
 
 
-•⁠  ⁠…práve tu sa predá polovica všetkých francúzskych čiernych hľuzoviek? Mestečko Richerenches hostí najväčší trh s tzv. „čiernym zlatom“ v Európe a susedné Châteauneuf du Pape získalo ako úplne prvé víno vo Francúzsku chránené označenie pôvodu (AOC). •⁠  ⁠…pravý nugát z Montélimaru má zákonom chránený recept? Hlavné mesto svetového nugátu stráži svoju tradíciu prísne – aby mohol niesť tento názov, musí obsahovať minimálne 30 % mandlí a 25 % medu. •⁠  ⁠.... je tam najzachovalejšie rímske divadlo v Európe? Rímske divadlo v meste Orange má ako jediné v Európe stále zachovanú pôvodnú monumentálnu javiskovú stenu vysokú 37 metrov. •⁠  ⁠...vďaka minimálnemu svetelnému znečisteniu patrí miestna nočná obloha k najčistejším v Európe? a práve preto je tu toľko hvezdární. •⁠  ⁠.... Mont Ventoux je najvyšším vrchom široko ďaleko? Týči sa nad krajinou osamotene, takže z neho za jasného počasia vidieť Alpy aj Stredozemné more.
 
 
 Pobyt si môžete objednať najneskôr do 30. apríla 2027. 
