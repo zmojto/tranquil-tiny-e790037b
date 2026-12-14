@@ -12,11 +12,8 @@ const RETREAT_IDS = [
   "costa-rica",
   "provence-haute-alpes",
   "portugal-soul",
-  "cyprus-awakening",
   "krpacovo-soul",
-  "croatia-harmony",
   "thailand-awakening",
-  "necpaly-retreat",
   "blatinka-retreat",
   "apulia-gargano",
 ];

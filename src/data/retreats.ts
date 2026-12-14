@@ -1,10 +1,3 @@
-import cyprusBedroom from "@/assets/cyprus-bedroom.jpg";
-import cyprusBlueLagoon from "@/assets/cyprus-blue-lagoon.jpg";
-import cyprusHero from "@/assets/cyprus-hero.jpg";
-import cyprusKonnosBay from "@/assets/cyprus-konnos-bay.webp";
-import cyprusLivingroom from "@/assets/cyprus-livingroom.jpg";
-import cyprusMimosaBeach from "@/assets/cyprus-mimosa-beach.jpg";
-import cyprusPoolNight from "@/assets/cyprus-pool-night.webp";
 import galleryFood from "@/assets/gallery-food.jpg";
 import galleryMeditation from "@/assets/gallery-meditation.jpg";
 import galleryNature from "@/assets/gallery-nature.jpg";
@@ -200,59 +193,6 @@ Večery spájajú našu skupinu pri večerách pri sviečkach s tým najlepším
     galleryImages: [galleryRoom, gallerySpa, galleryFood, galleryNature, galleryPool, galleryMeditation],
   },
   {
-    id: "cyprus-awakening",
-    name: "Cyprus Awakening",
-    tagline: "Slnečný pokoj",
-    location: "Protaras",
-    country: "Cyprus",
-    dates: "28. septembra – 4. októbra 2026",
-    price: 1100,
-    currency: "€",
-    spotsLeft: 2,
-    highlights: ["Meditácie pri mori", "Staroveké svätyne a energetické miesta", "Ostrovné dobrodružstvá"],
-    description: `Témou 7-dňového pobytu vo Villa Lucilla v pokojnom Protarase na východnom pobreží Cypru je práca s našou životnou energiou. Ponúkame vám nový pohľad – nie ako na niečo, čo „máme alebo nemáme“, ale ako na vedome riadený zdroj, ktorý dokážeme uchopiť, rozvíjať a aktívne využívať v každodennom živote.
-
-Každé ráno začína vedenou meditáciou a dychovými cvičeniami priamo na pláži, po ktorých nasleduje hatha joga. Popoludnia sú venované objavovaniu prírodných krás okolia – od majestátneho Cape Greco cez morské jaskyne Ayia Napa Sea Caves až po kryštáľovo čistú Konnos Bay a slávnu Fig Tree Bay.
-
-Villa Lucilla sa nachádza v tichej časti Protarasu (Anthorina Gardens), len krátkou prechádzkou od pláže Mimosa Beach. Ubytovanie je v dvojlôžkových izbách s prístupom k bazénu. Všetky jedlá sú vegetariánske a pripravované s láskou. Večery patria workshopom a zdieľaniu.\n\n\nJogový pobyt Cyprus Awakening si môžete objednať do 15. septembra 2026.`,
-    dailySchedule: [
-      { time: "7:00", activity: "Vedená meditácia a dychové cvičenia na pláži" },
-      { time: "8:00", activity: "Hatha joga" },
-      { time: "9:00", activity: "Raňajky" },
-      { time: "10:30", activity: "Workshop alebo voľný čas" },
-      { time: "14:00", activity: "Obed" },
-      { time: "16:00", activity: "Výlety v okolí (Cape Greco, Ayia Napa Sea Caves, Konnos Bay, Fig Tree Bay)" },
-      { time: "18:30", activity: "Joga a meditácia" },
-      { time: "20:00", activity: "Večera" },
-      { time: "21:00", activity: "Workshop" },
-    ],
-    inclusions: [
-      "7 nocí v exkluzívnej Villa Lucilla s prístupom k bazénu",
-      "Denné ranné a večerné jogové lekcie (hatha, vinyasa)",
-      "Vedené meditácie a dychové cvičenia na pláži",
-      "Vegetariánske jedlá a občerstvenie po celý deň",
-      "Workshopy zamerané na osobný rast",
-      "Kurátorované výlety: Cape Greco, morské jaskyne, Konnos Bay, Fig Tree Bay",
-      "Transfer z letiska Larnaka",
-      "Voľný prístup k pláži Mimosa Beach",
-    ],
-    heroImage: cyprusHero,
-    galleryImages: [
-      cyprusPoolNight,
-      cyprusLivingroom,
-      cyprusBedroom,
-      cyprusKonnosBay,
-      cyprusBlueLagoon,
-      cyprusMimosaBeach,
-    ],
-    travelInfo: {
-      outbound: { flight: "Wizz Air – Bratislava → Larnaka", time: "Pondelok 28. septembra, 11:00 → 15:05 (3h 5min)" },
-      returnFlight: { flight: "Wizz Air – Larnaka → Bratislava", time: "Nedeľa 4. októbra, 19:10 → 21:35 (3h 25min)" },
-      ticketPrice: "od 100- 350 €",
-      note: "Letenky sprostredkujeme – nie sú zahrnuté v cene pobytu.",
-    },
-  },
-  {
     id: "krpacovo-soul",
     name: "Krpáčovo Soul",
     tagline: "Tatranská harmónia",
@@ -308,60 +248,6 @@ Večery strávime spoločne s témami, ktoré aktuálne riešime v našich živo
     },
   },
   {
-    id: "croatia-harmony",
-    name: "Pura Vida Energia",
-    tagline: "Magická Dalmácia",
-    location: "Murvica, Zadar",
-    country: "Chorvátsko",
-    dates: "Jún 2028",
-    price: 1550,
-    spotsLeft: 10,
-    highlights: ["Bazén a jacuzzi", "Tenisový kurt a sauna", "Výlety po okolí Zadaru"],
-    description: `Zažite harmóniu tela a mysle v nádhernej kamennej Villa Quince neďaleko Zadaru na dalmatínskom pobreží. Táto luxusná vila s vyhrievaným bazénom, jacuzzi, saunou a tenisovým kurtom poskytuje ideálne prostredie pre 7-dňový transformačný pobyt uprostred stredomorskej prírody. Nachádza v pokojnej dedine Murvica, len niekoľko minút autom od mora. Ubytovanie je v elegantných izbách s výhľadom na záhradu.
-
-Každý deň začína vedenou meditáciou a dychovými cvičeniami, po ktorých nasleduje hatha joga. Popoludnia sú venované objavovaniu krás dalmatínskeho pobrežia – Národný park Kornati, vodopády Krka, staré mesto Zadar so slávnym morským orgánom, pláž Saharun či ostrov Ugljan a tiež kúpaniu v mori, v bazéne, saunovaniu, prípadne hraniu tenisu. Program je navrhnutý s dôrazom na rovnováhu medzi spoločným časom a priestorom len pre vás.
-
-Večery sú venované praktikovaniu jogy a workshopom na tému Mentálny detox. Budeme si spoločne klásť otázky a hľadať na ne odpovede.
-
-Všetky jedlá sú vegetariánske alebo ajurvédske, pripravované s láskou z čerstvých miestnych surovín.\n\n\nJogový pobyt Pura Vida Energia pripravujeme na jún 2027. Rezervácie budú otvorené čoskoro.`,
-    dailySchedule: [
-      { time: "7:00", activity: "Vedená meditácia a dychové cvičenia" },
-      { time: "8:00", activity: "Hatha joga" },
-      { time: "9:00", activity: "Raňajky" },
-      { time: "10:30", activity: "Workshop alebo voľný čas" },
-      { time: "14:00", activity: "Obed" },
-      { time: "16:00", activity: "Výlet v okolí" },
-      { time: "18:30", activity: "Joga a meditácia" },
-      { time: "20:00", activity: "Večera" },
-      { time: "21:00", activity: "Workshop" },
-    ],
-    inclusions: [
-      "7 nocí v luxusnej Villa Quince s vyhrievaným bazénom",
-      "Vegetariánske a ajurvédske jedlá a občerstvenie",
-      "Denné ranné a večerné jogové lekcie (hatha)",
-      "Vedené meditácie a dychové cvičenia",
-      "Workshopy zamerané na osobný rast",
-      "Prístup k saune, jacuzzi a fitness",
-      "Tenisový kurt a stolný tenis",
-      "Kurátorované výlety po okolí Zadaru",
-    ],
-    heroImage: "https://www.zadarvillas.com/photos/villas/header/04062025094615_dji-0336.jpg",
-    galleryImages: [
-      "https://www.zadarvillas.com/photos/villas/galleries/22082024125935_dji-0336.jpg",
-      "https://www.zadarvillas.com/photos/villas/galleries/22082024130139_dji-0413.jpg",
-      "https://www.zadarvillas.com/photos/villas/galleries/22082024130153_dji-0433.jpg",
-      "https://www.zadarvillas.com/photos/villas/galleries/22082024130701_dsc-5122.jpg",
-      "https://www.zadarvillas.com/photos/villas/galleries/22082024130858_dsc-5453.jpg",
-    ],
-    travelInfo: {
-      transportType: "individual",
-      outbound: { flight: "Individuálna doprava autom", time: "Príchod 12. septembra" },
-      returnFlight: { flight: "Individuálna doprava autom", time: "Odchod 19. septembra" },
-      ticketPrice: "individuálne",
-      note: "Doprava je individuálna – autom alebo na požiadanie vieme sprostredkovať spoločný odvoz.",
-    },
-  },
-  {
     id: "thailand-awakening",
     name: "Thailand Awakening",
     tagline: "Ostrovné prebudenie",
@@ -399,62 +285,6 @@ Koh Samui je ostrov kontrastov – od rušných nočných trhov po tiché medita
     ],
     heroImage: heroRetreat,
     galleryImages: [galleryMeditation, galleryPool, galleryRoom, galleryFood, gallerySpa, galleryNature],
-  },
-  {
-    id: "necpaly-retreat",
-    name: "Necpaly Stillness",
-    tagline: "Tichá Veľká Fatra",
-    location: "Necpaly, Veľká Fatra",
-    country: "Slovensko",
-    dates: "15. – 18. októbra 2026",
-    price: 420,
-    spotsLeft: 6,
-    highlights: ["Etikoterapia", "Sauna a vírivka pod hviezdami", "Túry vo Veľkej Fatre"],
-    description: `Doprajte si pár dní len pre seba v Chalet Alexandra, v srdci Národného parku Veľká Fatra. Chalet je exkluzívne útočisko ponúkajúce pokoj a mnoho možností. Tento 3-dňový retreat je pozvánkou spomaliť, stíšiť sa a znovu sa naladiť na svoje vnútro.
-
-Etikoterapia - séria inšpiratívnych prednášok „Spokojnosť je voľba“ vám ponúkne nový pohľad na každodenný život aj vaše vnútorné nastavenie. V rámci nich sa pozrieme bližšie na tému našej životnej spokojnosti. Nakoľko ju mám vo svojich rukách? A aké mám možnosti pri práci s ňou? Súčasťou našej práce bude aj tréning meditačnej praxe.
-
-Joga - jemná, pomalá prax s dlhším zotrvaním v pozíciách prináša hlboké uvoľnenie, regeneráciu a úľavu od napätia. Pomáha znižovať stres, uvoľniť telo a upokojiť myseľ.
-
-Program je navrhnutý s dôrazom na rovnováhu medzi spoločným časom a priestorom len pre vás. Oddýchnite si v saune či vírivke pod hviezdami, ponorte sa do ticha s knihou v útulnej relaxačnej miestnosti alebo objavujte krásu okolitej prírody na peších prechádzkach. Každý moment je pozvaním k regenerácii, uvoľneniu a hlbokému oddychu.\n\n\nJogový pobyt Necpaly Stillness si môžete objednať do 2. septembra 2026.`,
-
-    dailySchedule: [
-      { time: "7:00", activity: "Vedená meditácia a dychové cvičenia" },
-      { time: "8:00", activity: "Hatha joga – menšia skupina, individuálny prístup" },
-      { time: "9:00", activity: "Raňajky" },
-      { time: "10:30", activity: "Workshop – Spokojnosť je voľba" },
-      { time: "14:00", activity: "Obed" },
-      { time: "16:00", activity: "Výlety v okolí (túry vo Veľkej Fatre, prírodné pamiatky)" },
-      { time: "18:30", activity: "Joga a meditácia" },
-      { time: "20:00", activity: "Večera" },
-      { time: "21:00", activity: "Wellness – sauna a vírivka pod hviezdami" },
-    ],
-    inclusions: [
-      "3 noci v Chalet Alexandra (2–4 lôžkové izby)",
-      "Vegetariánske a ajurvédske jedlá a občerstvenie",
-      "Denné ranné a večerné jogové lekcie (hatha)",
-      "Vedené meditácie a dychové cvičenia",
-      "Etikoterapia workshopy – Spokojnosť je voľba",
-      "Sauna a vírivka pod hviezdami",
-      "Prístup k relaxačnej miestnosti a wellness",
-      "Prechádzky v Národnom parku Veľká Fatra",
-    ],
-    heroImage: "/images/necpaly/main.webp",
-    galleryImages: [
-      "/images/necpaly/vonka1.jpg",
-      "/images/necpaly/vonka3.jpg",
-      "/images/necpaly/dnu1.jpg",
-      "/images/necpaly/dnu4.jpg",
-      "/images/necpaly/vonka9.jpg",
-      "/images/necpaly/dnu8.jpg",
-    ],
-    travelInfo: {
-      transportType: "individual",
-      outbound: { flight: "Individuálna doprava autom", time: "Príchod 15. októbra" },
-      returnFlight: { flight: "Individuálna doprava autom", time: "Odchod 18. októbra" },
-      ticketPrice: "individuálne",
-      note: "Doprava je individuálna – autom. Na požiadanie vieme sprostredkovať spoločný odvoz.",
-    },
   },
   {
     id: "blatinka-retreat",
@@ -548,8 +378,8 @@ Termín pobytu sa upresní.`,
   },
 ];
 
-const activeOrder = ["krpacovo-soul", "cyprus-awakening", "necpaly-retreat"];
-const upcomingOrder = ["apulia-gargano", "provence-haute-alpes", "blatinka-retreat", "portugal-soul", "bali-bliss", "thailand-awakening", "costa-rica", "croatia-harmony"];
+const activeOrder = ["krpacovo-soul"];
+const upcomingOrder = ["apulia-gargano", "provence-haute-alpes", "blatinka-retreat", "portugal-soul", "bali-bliss", "thailand-awakening", "costa-rica"];
 export const retreats: Retreat[] = [
   ..._retreats.filter(r => activeOrder.includes(r.id)).sort((a, b) => activeOrder.indexOf(a.id) - activeOrder.indexOf(b.id)),
   ..._retreats.filter(r => upcomingOrder.includes(r.id)).sort((a, b) => upcomingOrder.indexOf(a.id) - upcomingOrder.indexOf(b.id)),
