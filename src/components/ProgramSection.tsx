@@ -6,8 +6,8 @@ const ProgramSection = () => {
     "Štýlové a pohodlné ubytovanie\n",
     "Denné ranné a večerné jogové lekcie",
     "Vedené meditácie a dychové cvičenia",
-    "Strava (líši sa podľa destinácie) ",
-    "Doprava ",
+    "Raňajky ",
+    "Doprava v mieste pobytu ",
     "Workshopy zamerané na osobný rast",
     "Kurátorované výlety",
     "Letenky a letiskové transfery"
