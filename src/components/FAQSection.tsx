@@ -24,7 +24,7 @@ const faqs = [
     answer: "Odporúčame pohodlné oblečenie na jogu, jogamatku, plavky, turistickú obuv, opaľovací krém a opakovane použiteľnú fľašu na vodu.",
   },
   {
-    question: "Ako sa dostanem na miesto pobytu?",
+    question: "?",
     answer: "Poskytujeme letiskové transfery z najbližšieho medzinárodného letiska pre každú destináciu. Podrobné pokyny k cestovaniu a informácie o vyzdvihnutí budú zaslané po potvrdení rezervácie.",
   },
   {
