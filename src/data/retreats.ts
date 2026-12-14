@@ -127,11 +127,34 @@ Náš butikový eko-lodge kladie dôraz na udržateľnosť a spojenie s prírodn
     price: 1500,
     spotsLeft: 12,
     highlights: ["Levanduľové polia", "Horská príroda", "Art de vivre"],
-    description: `Objavte čaro francúzskej Provence vo vysokohorskom prostredí regiónu Haute-Alpes. 8-nočný pobyt vás zavedie do krajiny, kde sa levanduľové polia stretávajú s majestátnymi alpskými štítmi a krištáľovo čistými jazerami.
+    description: `
 
-Každý deň začneme rannou jogovou praxou s výhľadom na hory, po ktorej nasledujú prechádzky v prírode, meditácie pri jazerách a workshopy v atmosfére autentickej provensálskej dediny.
 
-Tento pobyt je ideálnou kombináciou hĺbkovej regenerácie, kontaktu s prírodou a francúzskeho šarmu.`,
+Ak túžite po mieste, kde sa letné dni zdajú o čosi dlhšie, vzduch vonia omamne po rozohriatych bylinkách, kvetoch lipy či levandule a jediným vaším plánom je vychutnať si prítomný okamih, tak potom ste tu na spravnom mieste. Južné Francúzsko je stvorené pre všetkých, ktorí hľadajú rovnováhu medzi aktívnym objavovaním a pravým južanským umením žiť. Nás konkrétne čaká oblasť La Drôme a Vaucluse.
+
+
+Tento slnkom zaliaty kraj očarí svojou rozmanitosťou. Môžete si vybrať. Nádherná divoká príroda v prírodných parkoch alebo starobylé kamenné dedinky, v ktorých úzkych uličkách akoby sa zastavil čas a vy si tam v miestnom bare môžete vychutnávať svoje café au lait, pohár vína či pastisu. Kúpanie v čistučkých potokoch, či prechádzka okolo levanduľových polí, z bezpečnej vzdialenosti, pretože včielky tam majú poriadnu párty😊. Večerný koncert na námestí čarovnej dedinky či návšteva múzea, kde sa dozviete všetko o výrobe olivového oleja. Prehliadka Pápežského paláca alebo ochutnávka vín v neďalekom Chateauneuf du pape. Môžete si prisadnúť k pouličnému umelcovi alebo si namočiť uchodené nôžky v lavoir - historickej verejnej práčovni, na ktorú narazíte takmer v každej francúzskej dedinke.  V regiónoch La Drôme a Vaucluse patria k najmalebnejším detailom pouličnej architektúry😊
+A viete, že v La Drôme nájdete aj hlavné mesto lipy? Buis les Baronnies, tam kvitne tá najkvalitnejšia. Zaujímavosťou je, že samotný tradičný zber lipového kvetu v oblasti Baronnies bol v roku 2024 zapísaný do francúzskeho zoznamu nehmotného kultúrneho dedičstva UNESCO.
+
+
+Dovolenka na francúzskom juhu ale predovšetkým chutí. Na miestnych trhoch, le marché, si príde na svoje každý. Nepreberné množstvo lokálneho ovocia a zeleniny, olivy na všetky spôsoby, syry... francúzi ich vraj majú 365 druhov, na každý deň v roku jeden. Na juhu však musíte ochutnať Picodon - malý okrúhly kozí syr, typický  pre tento región.  Priamo na trhu si môžete kúpiť čerstvo uvarenú paellu  či ratatouille. A po trhu samozrejme do baru, ako to robia miestni. Porozprávať sa so susedmi, pri chutnej káve prebrať novinky😊   
+
+
+viete že:
+
+
+•⁠  ⁠…v tomto kúte Francúzska nájdete až 13 z najkrajších dedín krajiny? Oblasti La Drôme a Vaucluse sú domovom trinástich dedín zapísaných na oficiálnom zozname Les Plus Beaux Villages de France – od okrového Roussillonu až po zámocký Grignan.
+•⁠  ⁠…v Avignone stojí najväčší gotický palác v Európe? Monumentálny Pápežský palác má rozlohu zodpovedajúcu približne štyrom gotickým katedrálam a v meste Crest v Drôme sa zas týči najvyššia stredoveká veža (donjon) vo Francúzsku s výškou 52 metrov.
+
+
+•⁠  ⁠…práve tu sa predá polovica všetkých francúzskych čiernych hľuzoviek? Mestečko Richerenches hostí najväčší trh s tzv. „čiernym zlatom“ v Európe a susedné Châteauneuf du Pape získalo ako úplne prvé víno vo Francúzsku chránené označenie pôvodu (AOC).
+•⁠  ⁠…pravý nugát z Montélimaru má zákonom chránený recept? Hlavné mesto svetového nugátu stráži svoju tradíciu prísne – aby mohol niesť tento názov, musí obsahovať minimálne 30 % mandlí a 25 % medu.
+•⁠  ⁠.... je tam najzachovalejšie rímske divadlo v Európe? Rímske divadlo v meste Orange má ako jediné v Európe stále zachovanú pôvodnú monumentálnu javiskovú stenu vysokú 37 metrov.
+•⁠  ⁠...vďaka minimálnemu svetelnému znečisteniu patrí miestna nočná obloha k najčistejším v Európe? a práve preto je tu toľko hvezdární.
+•⁠  ⁠.... Mont Ventoux je najvyšším vrchom široko ďaleko? Týči sa nad krajinou osamotene, takže z neho za jasného počasia vidieť Alpy aj Stredozemné more.
+
+
+`,
     dailySchedule: [
       { time: "7:30", activity: "Ranná meditácia v záhrade" },
       { time: "8:00", activity: "Hatha joga (90 min)" },
