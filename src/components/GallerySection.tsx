@@ -6,6 +6,8 @@ import radostNaPlazi from "@/assets/galeria-radost-na-plazi.jpeg.asset.json";
 import troskuJogy from "@/assets/galeria-trosku-jogy.jpeg.asset.json";
 import cyprusPlaz from "@/assets/galeria-cyprus-plaz.jpeg.asset.json";
 import taktoSaMame from "@/assets/galeria-takto-sa-mame.jpeg.asset.json";
+import blatinkaKruh from "@/assets/galeria-blatinka-kruh.jpeg.asset.json";
+import blatinkaVecer from "@/assets/galeria-blatinka-vecer.jpeg.asset.json";
 
 const images = [
   { src: "/images/blatinka/group.webp", alt: "Skupina žien s rukami hore na pobyte Blatinka Roots", caption: "Blatinka - joga v prírode", position: "object-center" },
@@ -13,6 +15,8 @@ const images = [
   { src: troskuJogy.url, alt: "Cvičenie jogy pri bazéne počas pobytu", caption: "Trošku jogy", position: "object-[center_65%]" },
   { src: cyprusPlaz.url, alt: "Dve ženy sediace v objatí na piesočnatej pláži na Cypre", caption: "Cyprus – pláž", position: "object-top" },
   { src: taktoSaMame.url, alt: "Žena s rukami zdvihnutými k oblohe na skalnatom pobreží pri mori", caption: "Takto sa máme", position: "object-[center_55%]" },
+  { src: blatinkaKruh.url, alt: "Skupina žien sediaca v kruhu na podložkách v drevenom altánku na Blatinke", caption: "Blatinka – kruh v prírode", position: "object-[center_60%]" },
+  { src: blatinkaVecer.url, alt: "Večerná atmosféra so sviečkou, kvetmi a svetielkami na pobyte Blatinka", caption: "Blatinka – večerný kruh", position: "object-[center_55%]" },
 ];
 
 const GallerySection = () => {
