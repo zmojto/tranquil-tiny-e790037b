@@ -337,7 +337,7 @@ Koh Samui je ostrov kontrastov – od rušných nočných trhov po tiché medita
     tagline: "Malebné Podpoľanie",
     location: "Blatinka, Podpoľanie",
     country: "Slovensko",
-    dates: "20.-22. augusta 2027",
+    dates: "20.- 22. augusta 2027",
     price: 270,
     spotsLeft: 12,
     highlights: ["Etikoterapia", "Bazén", "Krása Podpoľania"],
