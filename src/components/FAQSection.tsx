@@ -31,6 +31,10 @@ const faqs = [
     question: "Aká je vaša politika zrušenia?",
     answer: "V prípade leteckých zájazdov, platí 70% refundácia 30 a viac dní pred začiatkom pobytu a 0% refundáciu v prípade zrušenia do 30 dní. V prípade nájdenia náhradníka vám celú sumu vrátime.\u00a0\nPre pobyty na Slovensku je refundácia 50% v prípade zrušenia 30 a menej dní pred začiatkom pobytu. V prípade nájdenia náhradníka vám celú sumu vrátime.\u00a0",
   },
+  {
+    question: "Je program povinný?",
+    answer: "Nie, program nie je povinný. Všetky lekcie, meditácie, workshopy aj výlety sú dobrovoľné – môžete sa zapojiť do toho, na čo máte chuť, alebo si dopriať čas len pre seba a oddych.",
+  },
 ];
 
 const FAQSection = () => {
