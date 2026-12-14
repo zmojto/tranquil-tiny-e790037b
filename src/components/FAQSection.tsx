@@ -25,7 +25,7 @@ const faqs = [
   },
   {
     question: "Čo nie je zahrnuté v cene pobytu?",
-    answer: "\n",
+    answer: "Obedy a večere nie sú zahrnuté vo všetkých pobytoch. Cena tiež nepokrýva cestovné poistenie, víza do Indie a dopravu na miesto odletu a príletu.\u00a0",
   },
   {
     question: "Aká je vaša politika zrušenia?",
