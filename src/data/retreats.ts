@@ -8,6 +8,7 @@ import heroRetreat from "@/assets/hero-retreat.webp";
 import provencePhoto from "@/assets/provence-levandulove-pole.jpeg.asset.json";
 import provenceGalleryLavender from "@/assets/provence-galeria-levandula.jpeg.asset.json";
 import provenceGalleryVillage from "@/assets/provence-galeria-dedinka.jpeg.asset.json";
+import provenceGalleryMarket from "@/assets/provence-galeria-3.jpeg.asset.json";
 import apuliaPhoto from "@/assets/apulia-trulli.jpeg.asset.json";
 import apuliaGallery14 from "@/assets/apulia-galeria-14.jpeg.asset.json";
 import apuliaGallery6 from "@/assets/apulia-galeria-6.jpeg.asset.json";
@@ -202,7 +203,7 @@ Pobyt si môžete objednať najneskôr do 30. apríla 2027. 
       "Workshopy a sprievodné aktivity",
     ],
     heroImage: provencePhoto.url,
-    galleryImages: [provenceGalleryLavender.url, provenceGalleryVillage.url],
+    galleryImages: [provenceGalleryLavender.url, provenceGalleryVillage.url, provenceGalleryMarket.url],
   },
   {
     id: "portugal-soul",
