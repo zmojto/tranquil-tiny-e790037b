@@ -274,7 +274,7 @@ Večery strávime spoločne s témami, ktoré aktuálne riešime v našich živo
     ],
     inclusions: [
       "4 noci v kolibe pri jazere v trojlôžkových a štvorlôžkových izbách",
-      "Vegetariánske a ajurvédske jedlá a občerstvenie",
+      "Chutná domáca strava",
       "Denné ranné a večerné jogové lekcie (hatha)",
       "Vedené meditácie a dychové cvičenia",
       "Workshopy na tému Práca s pozornosťou, Mentálna odolnosť",
