@@ -348,8 +348,7 @@ Koh Samui je ostrov kontrastov – od rušných nočných trhov po tiché medita
     price: 270,
     spotsLeft: 12,
     highlights: ["Etikoterapia", "Bazén", "Krása Podpoľania"],
-    description: `Sme natešené, že vám aj tento rok môžeme opäť ponúknuť našu srdcovku - víkendové stretnutie na Blatinke.
-Aj na tohtoročnom stretnutí náš čaká praktikovaná etikoterapia, pohrúženie v kruhu, zdieľania tém, ktoré aktuálne žijeme.  Kladieme si otázky a hľadáme na ne odpovede. 
+    description: `Sme nadšené, že vám môžeme aj tento rok opäť ponúknuť našu srdcovku - víkendové stretnutie na Blatinke. Aj na tohtoročnom stretnutí náš čaká praktikovaná etikoterapia, pohrúženie v kruhu, zdieľania tém, ktoré aktuálne žijeme. Kladieme si otázky a hľadáme na ne odpovede. 
 
 Budeme tancovať a spievať pri ohni. Hudobné nástroje sú vítané. Skvelým bonusom je bazén, ktorý máme k dispozícií. 
 
