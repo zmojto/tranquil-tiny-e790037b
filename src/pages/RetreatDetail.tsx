@@ -252,7 +252,7 @@ const RetreatDetail = () => {
       </section>
 
       {/* Travel Info Section */}
-      {retreat.travelInfo && (() => {
+      {retreat.id !== "krpacovo-soul" && retreat.travelInfo && (() => {
         const isFlight = !retreat.travelInfo.transportType || retreat.travelInfo.transportType === "flight";
         const TransportIcon = isFlight ? Plane : Car;
         return (
