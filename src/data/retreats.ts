@@ -123,7 +123,7 @@ Náš butikový eko-lodge kladie dôraz na udržateľnosť a spojenie s prírodn
     tagline: "ALPSKÝ RELAX",
     location: "Provensálsko",
     country: "Francúzsko",
-    dates: "11.-18. júl 2027\u00a0",
+    dates: "11.- 18. júl 2027\u00a0",
     price: 1500,
     spotsLeft: 12,
     highlights: ["Levanduľové polia", "Horská príroda", "Art de vivre"],
