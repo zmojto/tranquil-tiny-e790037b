@@ -191,9 +191,9 @@ Pobyt si môžete objednať najneskôr do 30. apríla 2027. 
     ],
     inclusions: [
       "7 nocí ubytovania vo vile s bazénom",
-      "Všetky jedlá z miestnych a sezónnych surovín",
+      "Všetky jedlách a sezónnych surovín",
       "Denné jogové a meditačné lekcie",
-      "Túry v alpskej prírode",
+      "Kurátorský zostavené poznávacie výlety",
       "Letenky a doprava vo Francúzsku",
       "Workshopy a sprievodné aktivity",
     ],
