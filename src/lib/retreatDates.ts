@@ -43,20 +43,35 @@ export function parseRetreatDates(
 
   // cross-month: "28. septembra – 4. októbra 2026"
   m = lower.match(
-    /(\d{1,2})\.\s*([a-záäčďéíĺľňóôŕšťúýž]+)\s*[–-]\s*(\d{1,2})\.\s*([a-záäčďéíĺľňóôŕšťúýž]+)\s+(\d{4})/
+    /(\d{1,2})\.\s*([a-záäčďéíĺľňóôŕšťúýž]+)(?:\s+(\d{4}))?\s*[–-]\s*(\d{1,2})\.\s*([a-záäčďéíĺľňóôŕšťúýž]+)\s+(\d{4})/
   );
   if (m) {
-    const mo1 = monthMap[m[2]];
-    const mo2 = monthMap[m[4]];
+    const mo1 = monthMap[m[2] ?? ""];
+    const mo2 = monthMap[m[5] ?? ""];
     if (mo1 && mo2) {
-      const year = +m[5];
-      const startYear = mo1 > mo2 ? year - 1 : year;
+      const endYear = +(m[6] ?? 0);
+      const startYear = m[3] ? +m[3] : mo1 > mo2 ? endYear - 1 : endYear;
       return {
-        startDate: `${startYear}-${pad(mo1)}-${pad(+m[1])}`,
-        endDate: `${year}-${pad(mo2)}-${pad(+m[3])}`,
+        startDate: `${startYear}-${pad(mo1)}-${pad(+(m[1] ?? 1))}`,
+        endDate: `${endYear}-${pad(mo2)}-${pad(+(m[4] ?? 1))}`,
       };
     }
   }
 
   return null;
+}
+
+export function getRetreatStartDateKey(dates: string): string {
+  const parsed = parseRetreatDates(dates);
+  if (parsed) return parsed.startDate;
+
+  const monthYear = dates
+    .toLowerCase()
+    .match(/([a-záäčďéíĺľňóôŕšťúýž]+)\s+(\d{4})/);
+  if (monthYear) {
+    const mo = monthMap[monthYear[1] ?? ""];
+    if (mo) return `${monthYear[2]}-${pad(mo)}-01`;
+  }
+
+  return "9999-99-99";
 }

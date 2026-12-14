@@ -4,17 +4,21 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { retreats } from "@/data/retreats";
+import { getRetreatStartDateKey } from "@/lib/retreatDates";
 
-export const activeIds = ["krpacovo-soul", "apulia-gargano", "provence-haute-alpes", "blatinka-retreat", "india-tiruvannamalai"];
+export const activeIds = ["krpacovo-soul", "provence-haute-alpes", "blatinka-retreat", "apulia-gargano", "india-tiruvannamalai"];
 export const upcomingIds = ["bali-bliss", "costa-rica"];
 
 const orderedIds = [...activeIds, ...upcomingIds];
 
 const EventsSection = () => {
-  // Filter and order retreats according to defined order
+  // Filter and sort retreats chronologically by start date
   const filteredRetreats = orderedIds
     .map((id) => retreats.find((r) => r.id === id))
-    .filter((r): r is (typeof retreats)[number] => Boolean(r));
+    .filter((r): r is (typeof retreats)[number] => Boolean(r))
+    .sort((a, b) =>
+      getRetreatStartDateKey(a.dates).localeCompare(getRetreatStartDateKey(b.dates))
+    );
   return (
     <section id="retreats" className="py-24 md:py-32 bg-card scroll-mt-20">
       <div className="container max-w-6xl mx-auto px-6">

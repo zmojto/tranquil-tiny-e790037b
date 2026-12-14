@@ -498,7 +498,7 @@ Fascinujúcim paradoxom tohto miesta je, že uprostred všetkého toho ruchu, tr
   },
 ];
 
-const activeOrder = ["krpacovo-soul", "apulia-gargano", "provence-haute-alpes", "blatinka-retreat", "india-tiruvannamalai"];
+const activeOrder = ["krpacovo-soul", "provence-haute-alpes", "blatinka-retreat", "apulia-gargano", "india-tiruvannamalai"];
 const upcomingOrder = ["portugal-soul", "bali-bliss", "thailand-awakening", "costa-rica"];
 export const retreats: Retreat[] = [
   ..._retreats.filter(r => activeOrder.includes(r.id)).sort((a, b) => activeOrder.indexOf(a.id) - activeOrder.indexOf(b.id)),
