@@ -16,6 +16,7 @@ const RETREAT_IDS = [
   "thailand-awakening",
   "blatinka-retreat",
   "apulia-gargano",
+  "india-tiruvannamalai",
 ];
 
 interface Entry {

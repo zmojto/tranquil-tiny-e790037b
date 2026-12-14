@@ -7,6 +7,8 @@ import gallerySpa from "@/assets/gallery-spa.jpg";
 import heroRetreat from "@/assets/hero-retreat.webp";
 import provencePhoto from "@/assets/provence-levandulove-pole.jpeg.asset.json";
 import apuliaPhoto from "@/assets/apulia-trulli.jpeg.asset.json";
+import indiaTemplePhoto from "@/assets/india-tiruvannamalai-chram.jpeg.asset.json";
+import indiaCoastPhoto from "@/assets/india-pobrezie.jpeg.asset.json";
 
 export interface DailyScheduleItem {
   time: string;
@@ -421,9 +423,47 @@ Pobyt si môžete objednať najneskôr do 31. mája 2027.
     heroImage: apuliaPhoto.url,
     galleryImages: [galleryMeditation, galleryNature, galleryFood, galleryPool, gallerySpa, galleryRoom],
   },
+  {
+    id: "india-tiruvannamalai",
+    name: "Tiruvannamalai Soul",
+    tagline: "Kto som?",
+    location: "Tiruvannamalai",
+    country: "India",
+    dates: "29. decembra – 9. januára 2028",
+    price: 2250,
+    spotsLeft: 10,
+    highlights: ["Posvätná hora Arunáčala", "Učenie Ramanu Maharišiho", "Púť okolo Arunáčaly"],
+    description: `Tiruvannamalai, posvätné mesto na juhu Indie, ležiace na úpätí hory Arunáčala, patrí k najvýznamnejším duchovným centrám Indie. Už po stáročia priťahuje ľudí, ktorí hľadajú odpovede na otázky o podstate ľudskej existencie. Práve tu žil a pôsobil jeden z najvýznamnejších duchovných učiteľov minulého storočia, Ramana Mahariši, ktorého učenie vychádza z jednoduchej, no nesmierne hlbokej otázky: Kto som?
+
+Arunáčala je v hinduistickej tradícii považovaná za manifestáciu boha Šivu, ktorý sa práve na tomto mieste zjavil v podobe nekonečného stĺpa ohňa, ktorého začiatok ani koniec nedokázali nájsť ani samotní bohovia. Arunáčala je dodnes uctievaná ako symbol poznania a svetla, ktoré rozpúšťa nevedomosť. Pútnici z celého sveta sem prichádzajú, aby v meditácii, modlitbe či počas tradičného štrnásť kilometrového putovania okolo posvätnej hory nachádzali hlbšie spojenie so sebou samými.
+
+Tiruvannamalai však nie je len o spiritualite. Je aj o radosti z obyčajného života. O rannom čaji masala, čerstvých kokosoch, jedle podávanom na banánových listoch, vôni korenín, farebných trhoch a spontánnych stretnutiach s ľuďmi. O teplých decembrových dňoch, pomalých ránach, joge, rozhovoroch a večeroch pod indickou oblohou.
+
+Fascinujúcim paradoxom tohto miesta je, že uprostred všetkého toho ruchu, trúbenia rikší, farieb a neutíchajúceho života môžeme objaviť pozoruhodný pokoj. Začíname si uvedomovať, že ticho nemusí byť neprítomnosťou zvukov a že vnútorný pokoj nemusí byť podmienený tým, čo sa odohráva okolo nás.`,
+    dailySchedule: [
+      { time: "6:30", activity: "Ranná meditácia" },
+      { time: "7:30", activity: "Jemná hatha joga" },
+      { time: "9:00", activity: "Raňajky a čaj masala" },
+      { time: "10:30", activity: "Návšteva posvätných miest alebo voľný čas" },
+      { time: "13:00", activity: "Obed a oddych" },
+      { time: "16:00", activity: "Púť okolo Arunáčaly alebo prechádzka mestom" },
+      { time: "18:30", activity: "Meditácia, rozhovory a zdieľanie" },
+      { time: "20:00", activity: "Večera pod indickou oblohou" },
+    ],
+    inclusions: [
+      "11 nocí ubytovania v Tiruvannamalai",
+      "Denné jogové a meditačné lekcie",
+      "Sprievodená púť okolo hory Arunáčala",
+      "Návšteva Ramanashramu a posvätných miest",
+      "Spoločné večery, rozhovory a zdieľanie",
+      "Objavovanie miestnych trhov a indickej kultúry",
+    ],
+    heroImage: indiaCoastPhoto.url,
+    galleryImages: [indiaTemplePhoto.url, indiaCoastPhoto.url],
+  },
 ];
 
-const activeOrder = ["krpacovo-soul", "apulia-gargano", "provence-haute-alpes", "blatinka-retreat"];
+const activeOrder = ["krpacovo-soul", "apulia-gargano", "provence-haute-alpes", "blatinka-retreat", "india-tiruvannamalai"];
 const upcomingOrder = ["portugal-soul", "bali-bliss", "thailand-awakening", "costa-rica"];
 export const retreats: Retreat[] = [
   ..._retreats.filter(r => activeOrder.includes(r.id)).sort((a, b) => activeOrder.indexOf(a.id) - activeOrder.indexOf(b.id)),
