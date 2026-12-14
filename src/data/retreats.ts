@@ -482,8 +482,8 @@ Fascinujúcim paradoxom tohto miesta je, že uprostred všetkého toho ruchu, tr
     inclusions: [
       "11 nocí ubytovania v Tiruvannamalai",
       "Denné jogové a meditačné lekcie",
-      "Sprievodená púť okolo hory Arunáčala",
-      "Návšteva Ramanashramu a posvätných miest",
+      "Púť okolo hory Arunáčala",
+      "Návšteva svätýň a starých chrámov",
       "Spoločné večery, rozhovory a zdieľanie",
       "Objavovanie miestnych trhov a indickej kultúry",
     ],
