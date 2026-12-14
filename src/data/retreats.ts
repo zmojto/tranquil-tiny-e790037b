@@ -147,11 +147,10 @@ viete že:
 •⁠  ⁠…v Avignone stojí najväčší gotický palác v Európe? Monumentálny Pápežský palác má rozlohu zodpovedajúcu približne štyrom gotickým katedrálam a v meste Crest v Drôme sa zas týči najvyššia stredoveká veža (donjon) vo Francúzsku s výškou 52 metrov.
 
 
-•⁠  ⁠…práve tu sa predá polovica všetkých francúzskych čiernych hľuzoviek? Mestečko Richerenches hostí najväčší trh s tzv. „čiernym zlatom“ v Európe a susedné Châteauneuf du Pape získalo ako úplne prvé víno vo Francúzsku chránené označenie pôvodu (AOC).
-•⁠  ⁠…pravý nugát z Montélimaru má zákonom chránený recept? Hlavné mesto svetového nugátu stráži svoju tradíciu prísne – aby mohol niesť tento názov, musí obsahovať minimálne 30 % mandlí a 25 % medu.
-•⁠  ⁠.... je tam najzachovalejšie rímske divadlo v Európe? Rímske divadlo v meste Orange má ako jediné v Európe stále zachovanú pôvodnú monumentálnu javiskovú stenu vysokú 37 metrov.
-•⁠  ⁠...vďaka minimálnemu svetelnému znečisteniu patrí miestna nočná obloha k najčistejším v Európe? a práve preto je tu toľko hvezdární.
-•⁠  ⁠.... Mont Ventoux je najvyšším vrchom široko ďaleko? Týči sa nad krajinou osamotene, takže z neho za jasného počasia vidieť Alpy aj Stredozemné more.
+•⁠  ⁠…práve tu sa predá polovica všetkých francúzskych čiernych hľuzoviek? Mestečko Richerenches hostí najväčší trh s tzv. „čiernym zlatom“ v Európe a susedné Châteauneuf du Pape získalo ako úplne prvé víno vo Francúzsku chránené označenie pôvodu (AOC). •⁠  ⁠…pravý nugát z Montélimaru má zákonom chránený recept? Hlavné mesto svetového nugátu stráži svoju tradíciu prísne – aby mohol niesť tento názov, musí obsahovať minimálne 30 % mandlí a 25 % medu. •⁠  ⁠.... je tam najzachovalejšie rímske divadlo v Európe? Rímske divadlo v meste Orange má ako jediné v Európe stále zachovanú pôvodnú monumentálnu javiskovú stenu vysokú 37 metrov. •⁠  ⁠...vďaka minimálnemu svetelnému znečisteniu patrí miestna nočná obloha k najčistejším v Európe? a práve preto je tu toľko hvezdární. •⁠  ⁠.... Mont Ventoux je najvyšším vrchom široko ďaleko? Týči sa nad krajinou osamotene, takže z neho za jasného počasia vidieť Alpy aj Stredozemné more.
+
+
+Pobyt si môžete objednať najneskôr do 30. apríla 2027. 
 
 
 `,
