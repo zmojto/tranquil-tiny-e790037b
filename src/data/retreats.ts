@@ -121,7 +121,7 @@ Náš butikový eko-lodge kladie dôraz na udržateľnosť a spojenie s prírodn
     id: "provence-haute-alpes",
     name: "Provence Beauty",
     tagline: "ALPSKÝ RELAX",
-    location: "Haute-Alpes",
+    location: "Provensálsko",
     country: "Francúzsko",
     dates: "11.-18. júl 2027\u00a0",
     price: 1500,
