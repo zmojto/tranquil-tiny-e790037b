@@ -12,8 +12,8 @@ const faqs = [
     answer: "Základný rozdiel je v dĺžke pobytu. Pripravili sme pre vás kratšie aj dlhšie pobyty. Ďalší rozdiel je v programe, ten závisí od destinácie. Pri každom pobyte je však možnosť venovať sa joge, funkčnému dýchaniu a práci s nastavením mysle.",
   },
   {
-    question: "Čo nie je zahrnuté v balíku pobytu?",
-    answer: "Každý pobyt zahŕňa ubytovanie, tri organické jedlá denne, jogové lekcie, workshopy, vedené meditácie, výlety do prírody, letiskové transfery. Od príchodu spomalíte a regenerujete. Pohyb, dych a ticho postupne uvoľnia napätie a vrátia vás viac k sebe - pokojnejších, pevnejších, viac v rovnováhe.",
+    question: "Čo je zahrnuté v balíku pobytu?",
+    answer: "Každý pobyt zahŕňa ubytovanie, jogové lekcie, lekcie funkčného dýchania, workshopy, vedené meditácie, výlety do prírody, letenky a letiskové transfery, dopravu v mieste pobytu.",
   },
   {
     question: "Potrebujem predchádzajúce skúsenosti s jogou?",
