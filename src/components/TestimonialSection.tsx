@@ -7,7 +7,7 @@ const TestimonialSection = () => {
         <Quote className="w-12 h-12 text-primary/30 mx-auto mb-8" />
         
         <blockquote className="font-serif text-2xl md:text-3xl lg:text-4xl text-foreground leading-relaxed mb-10 italic">
-          "Pobyt na Cypre bolo to moje najlepšie spontánne rozhodnutie aké som kedy\nurobila. Bolo tam všetko čo moje telo a duša práve potrebovali. Ranné\ndychové cvičenie na pobreží pri východe slnka , hatha yoga s Alenkou ,\nktorá presne vie čo robí a čo práve potrebujete , výlety autom do\nokolia , pútavé a nezabudnuteľné večerné prednášky so Sabínkou.\nStretnutie s týmito dievčatami bolo pre mňa krásnou skúsenosťou. Obe \nvedia čo robia a aj hovoria a od prvého momentu som sa s nimi cítila\npríjemne. Nesmiem ale ani zabudnúť na výbornú vegetariánsku stravu a\nperfektné ubytovanie . Prežila som úžasných 7 dní v spoločnosti ešte\núžasnejších ľudí a teším sa na ďalšie pobyty. ĎAKUJEM. Iva"
+          "Pobyt na Cypre bolo to moje najlepšie spontánne rozhodnutie aké som kedy urobila. Bolo tam všetko, čo moje telo a duša práve potrebovali. Ranné dychové cvičenie na pobreží pri východe slnka, hatha yoga s Alenkou, ktorá presne vie čo robí a čo práve potrebujete, výlety autom do okolia, pútavé a nezabudnuteľné večerné prednášky so Sabínkou. Stretnutie s týmito dievčatami bolo pre mňa krásnou skúsenosťou. Obe vedia čo robia a aj hovoria a od prvého momentu som sa s nimi cítila príjemne. Nesmiem ale ani zabudnúť na výbornú vegetariánsku stravu a perfektné ubytovanie . Prežila som úžasných 7 dní v spoločnosti ešte úžasnejších ľudí a teším sa na ďalšie pobyty. ĎAKUJEM. Iva"
         </blockquote>
         
         <div className="flex items-center justify-center gap-4">
