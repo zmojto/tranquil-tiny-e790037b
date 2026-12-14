@@ -245,7 +245,7 @@ Večery spájajú našu skupinu pri večerách pri sviečkach s tým najlepším
     country: "Slovensko",
     dates: "27. – 30. máj 2027",
     price: 420,
-    spotsLeft: 0,
+    spotsLeft: 12,
     highlights: ["Koliba pri jazere", "Paddleboarding", "Sauna a wellness"],
     description: `Doprajeme si pokojný pobyt v srdci Nízkych Tatier, v malebnom Krpáčove. Štyri dni v objatí prírody, pri Krpáčovskom jazere, obkolesení smrekovými lesmi. Ubytovanie je v trojlôžkových a štvorlôžkových izbách v kolibe priamo pri jazere.
 
