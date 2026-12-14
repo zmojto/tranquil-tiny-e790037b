@@ -29,6 +29,8 @@ import indiaGallery3 from "@/assets/india-galeria-3.jpeg.asset.json";
 import indiaGalleryI4 from "@/assets/india-galeria-i4.jpeg.asset.json";
 import indiaGalleryI3 from "@/assets/india-galeria-i3.jpeg.asset.json";
 import indiaGalleryI2 from "@/assets/india-galeria-i2.jpeg.asset.json";
+import indiaTempleCourtyard from "@/assets/india-chramove-nadvorie.jpeg.asset.json";
+import indiaStoneTemple from "@/assets/india-kamenny-chram.jpeg.asset.json";
 
 export interface DailyScheduleItem {
   time: string;
@@ -490,6 +492,8 @@ Fascinujúcim paradoxom tohto miesta je, že uprostred všetkého toho ruchu, tr
       indiaGalleryI4.url,
       indiaGalleryI3.url,
       indiaGalleryI2.url,
+      indiaTempleCourtyard.url,
+      indiaStoneTemple.url,
     ],
   },
 ];
