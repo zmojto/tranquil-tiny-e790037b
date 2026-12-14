@@ -380,7 +380,7 @@ Pobyt Blatinka Roots si môžete objednať do 31. mája 2027. 
     tagline: "Po stopách archanjela Michaela",
     location: "Monte Sant'Angelo, Gargano",
     country: "Taliansko",
-    dates: "\u00a013.-19 . september 2027\u00a0",
+    dates: "\u00a013.-20 . september 2027\u00a0",
     price: 1200,
     spotsLeft: 10,
     highlights: [
