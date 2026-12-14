@@ -13,7 +13,7 @@ const faqs = [
   },
   {
     question: "Čo je zahrnuté v balíku pobytu?",
-    answer: "Každý pobyt zahŕňa ubytovanie, jogové lekcie, lekcie funkčného dýchania, workshopy, vedené meditácie, výlety do prírody, letenky a letiskové transfery, dopravu v mieste pobytu.",
+    answer: "Každý pobyt zahŕňa ubytovanie, jogové lekcie, lekcie funkčného dýchania, workshopy, vedené meditácie, výlety do prírody, letenky a letiskové transfery, dopravu v mieste pobytu. V prípade záujmu rady poskytneme etikoterapeutickú konzultáciu, jogovu konzultáciu a funkčného dýchania.",
   },
   {
     question: "Potrebujem predchádzajúce skúsenosti s jogou?",
