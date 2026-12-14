@@ -372,11 +372,21 @@ Veľkou podporou pri našej práci je krásne prostredie Podpoľania. Sme v lone
       "Práca so živlom ohňa",
       "Joga pre začiatočníkov",
     ],
-    description: `Zažite čarovnú Apúliu na polostrove Gargano v južnom Taliansku. Naša cesta nás zavedie do Monte Sant'Angelo – starobylého pútnického miesta, ktoré po stáročia navštevovali pápeži aj svätci. Je to miesto, kde sa podľa tradície zjavil archanjel Michael.
+    description: `Apúlia, slnkom pobozkaný opätok talianskej čižmy. Čarovná, pripravená odkrývať nám svoje krásy. Tento autentický kút južného Talianska očarí svojou jednoduchosťou a svojským šarmom. Región je preslávený bielymi mestečkami, vínom, olivami a chutnou kuchyňou. Špecifikom tohto kraja sú trulli, domčeky, ktoré inde nenájdete. A samozrejme, nesmieme zabudnúť na krásne, tyrkysové more. 
+
+
+Apúlia však ukrýva aj poklad, po stopách ktorého sa spolu vyberieme. 
+Vysoko vo vápencových horách talianskeho polostrova Gargano, v mestečku Monte Sant' Angelo, nájdeme jedno z najmocnejších duchovných miest Európy - Jaskyňu svätého Michaela Archanjela, známa ako „Nebeská bazilika“. Jediný chrám neposvätený ľudskou rukou. Podľa prastarej tradície z 5. storočia si túto prírodnú skalnú jaskyňu vybral a posvätil sám archanjel Michael.  Je to miesto, ktoré sa spája s jeho štyrmi zjaveniami. Keď zostúpite po 86 kamenných schodoch hlboko do vnútra hory, ocitnete sa v tichom, mystickom priestore, kde sa po stáročia zastavovali králi, pápeži, križiaci aj obyčajní pútnici hľadajúci ochranu, silu a vnútorné vedenie. Jedným z nich bol aj svätý František z Assisi. Keď sem v 13. storočí doputoval, z hlbokej úcty sa necítil hodný vstúpiť priamo do vnútra jaskyne - zostal kľačať pri vchode a do kameňa vyryl kríž v tvare písmena T.
+
+
+Jaskyňa na Gargane nie je osamelým bodom na mape. Leží priamo na legendárnej Posvätnej línii svätého Michala - dokonalej priamke, ktorá spája sedem najslávnejších michalských svätýň od Írska cez francúzsky Mont-Saint-Michel až po Izrael a symbolizuje úder archanjelovho meča.
 
 Pobyt prepojí prácu so živlom ohňa s jemnou jogovou praxou určenou aj pre úplných začiatočníkov. Spoločne budeme objavovať posvätné miesta, meditovať a vnímať silu tohto výnimočného prostredia, kde sa história, spiritualita a príroda stretávajú v jedinečnej harmónii.
 
-Termín pobytu sa upresní.`,
+
+
+
+`,
     dailySchedule: [
       { time: "7:00", activity: "Vedená meditácia a dychové cvičenia" },
       { time: "8:00", activity: "Joga pre začiatočníkov" },
