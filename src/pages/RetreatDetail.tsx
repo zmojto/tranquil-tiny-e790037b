@@ -150,7 +150,7 @@ const RetreatDetail = () => {
             <div className="flex items-center gap-2">
               <Users className="w-5 h-5 text-primary" />
               {retreat.spotsLeft === 0 ? (
-                <span className="font-bold text-destructive">REZERVÁCIA UZAVRETÁ</span>
+                <span className="font-bold text-destructive">10</span>
               ) : (
                 <span>{retreat.spotsLeft} zostávajúcich miest</span>
               )}
