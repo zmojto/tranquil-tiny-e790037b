@@ -29,7 +29,7 @@ const FooterSection = () => {
               </a>
               <span className="flex items-center gap-3 text-primary-foreground/80 justify-center md:justify-start">
                 <MapPin className="w-5 h-5" />
-                Cyprus • Podpoľanie • Krpáčovo
+                {"\n"}
               </span>
             </div>
           </div>
