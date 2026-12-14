@@ -5,6 +5,7 @@ import galleryPool from "@/assets/gallery-pool.jpg";
 import galleryRoom from "@/assets/gallery-room.jpg";
 import gallerySpa from "@/assets/gallery-spa.jpg";
 import heroRetreat from "@/assets/hero-retreat.webp";
+import provencePhoto from "@/assets/provence-levandulove-pole.jpeg.asset.json";
 
 export interface DailyScheduleItem {
   time: string;
@@ -171,7 +172,7 @@ Pobyt si môžete objednať najneskôr do 30. apríla 2027. 
       "Návšteva levanduľových polí",
       "Workshopy a sprievodné aktivity",
     ],
-    heroImage: heroRetreat,
+    heroImage: provencePhoto.url,
     galleryImages: [galleryPool, galleryNature, galleryFood, galleryMeditation, gallerySpa, galleryRoom],
   },
   {
