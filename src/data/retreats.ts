@@ -8,7 +8,7 @@ import heroRetreat from "@/assets/hero-retreat.webp";
 import provencePhoto from "@/assets/provence-levandulove-pole.jpeg.asset.json";
 import apuliaPhoto from "@/assets/apulia-trulli.jpeg.asset.json";
 import indiaTemplePhoto from "@/assets/india-tiruvannamalai-chram.jpeg.asset.json";
-import indiaCoastPhoto from "@/assets/india-pobrezie.jpeg.asset.json";
+import indiaCoastPhoto from "@/assets/india-pobrezie-vyrovnane.jpeg.asset.json";
 
 export interface DailyScheduleItem {
   time: string;
