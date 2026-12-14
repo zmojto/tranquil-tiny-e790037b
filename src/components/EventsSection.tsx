@@ -5,8 +5,8 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { retreats } from "@/data/retreats";
 
-export const activeIds = ["krpacovo-soul"];
-export const upcomingIds = ["apulia-gargano", "provence-haute-alpes", "blatinka-retreat", "bali-bliss", "costa-rica"];
+export const activeIds = ["krpacovo-soul", "apulia-gargano", "provence-haute-alpes", "blatinka-retreat"];
+export const upcomingIds = ["bali-bliss", "costa-rica"];
 
 const orderedIds = [...activeIds, ...upcomingIds];
 

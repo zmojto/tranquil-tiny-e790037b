@@ -378,8 +378,8 @@ Termín pobytu sa upresní.`,
   },
 ];
 
-const activeOrder = ["krpacovo-soul"];
-const upcomingOrder = ["apulia-gargano", "provence-haute-alpes", "blatinka-retreat", "portugal-soul", "bali-bliss", "thailand-awakening", "costa-rica"];
+const activeOrder = ["krpacovo-soul", "apulia-gargano", "provence-haute-alpes", "blatinka-retreat"];
+const upcomingOrder = ["portugal-soul", "bali-bliss", "thailand-awakening", "costa-rica"];
 export const retreats: Retreat[] = [
   ..._retreats.filter(r => activeOrder.includes(r.id)).sort((a, b) => activeOrder.indexOf(a.id) - activeOrder.indexOf(b.id)),
   ..._retreats.filter(r => upcomingOrder.includes(r.id)).sort((a, b) => upcomingOrder.indexOf(a.id) - upcomingOrder.indexOf(b.id)),
