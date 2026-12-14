@@ -258,7 +258,7 @@ Villa Lucilla sa nachádza v tichej časti Protarasu (Anthorina Gardens), len kr
     tagline: "Tatranská harmónia",
     location: "Krpáčovo",
     country: "Slovensko",
-    dates: "'27. – 30. máj 2027",
+    dates: "27. – 30. máj 2027",
     price: 420,
     spotsLeft: 0,
     highlights: ["Koliba pri jazere", "Paddleboarding", "Sauna a wellness"],
