@@ -329,6 +329,7 @@ Pracujeme s našou mysľou, s jej prepojením na telo, vôľu a naše emócie. P
 Veľkou podporou pri našej práci je krásne prostredie Podpoľania. Sme v lone prírody v starostlivých rukách milých domácich, známych svojou skvelou kuchyňou. Stravu chystá pani domáca – chutné vegetariánske jedlá z ich vlastnej záhrady.
 
 
+Veľkosť skupiny je 12 osôb. V cene je zahrnuté ubytovanie s plnou penziou, organizácia a v prípade záujmu individuálne konzultácie (etikoterapia, funkčné dýchanie, joga). 
 
 Pobyt Blatinka Roots si môžete objednať do 31. mája 2027. 
 `,
