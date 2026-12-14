@@ -381,8 +381,6 @@ Pobyt Blatinka Roots si môžete objednať do 31. mája 2027. 
       "/images/blatinka/group.webp",
       "/images/blatinka/interior.webp",
       "/images/blatinka/garden.jpg",
-      "/images/blatinka/yoga.jpg",
-      "/images/blatinka/main.jpg",
     ],
     travelInfo: {
       transportType: "individual",
