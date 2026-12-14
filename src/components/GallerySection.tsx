@@ -2,20 +2,17 @@ import { useState } from "react";
 import { Dialog, DialogContent } from "@/components/ui/dialog";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
 
-import cyprusPoolNight from "@/assets/cyprus-pool-night.webp";
-
-import cyprusBlueLagoon from "@/assets/cyprus-blue-lagoon.jpg";
-import cyprusBedroom from "@/assets/cyprus-bedroom.jpg";
-import cyprusKonnosBay from "@/assets/cyprus-konnos-bay.webp";
-import cyprusMimosaBeach from "@/assets/cyprus-mimosa-beach.jpg";
+import radostNaPlazi from "@/assets/galeria-radost-na-plazi.jpeg.asset.json";
+import troskuJogy from "@/assets/galeria-trosku-jogy.jpeg.asset.json";
+import cyprusPlaz from "@/assets/galeria-cyprus-plaz.jpeg.asset.json";
+import taktoSaMame from "@/assets/galeria-takto-sa-mame.jpeg.asset.json";
 
 const images = [
-  { src: cyprusPoolNight, alt: "Bazén pri západe slnka na Cypre", caption: "Cyprus – bazén" },
-  { src: "/images/blatinka/interior.webp", alt: "Útulná spoločenská miestnosť v Blatinke", caption: "Blatinka - spoločné priestory" },
-  { src: "/images/necpaly/main-card.webp", alt: "Chalet Alexandra v Necpaloch", caption: "Necpaly – Veľká Fatra" },
-  { src: "/images/blatinka/group.webp", alt: "Skupina žien s rukami hore na pobyte Blatinka Roots", caption: "Blatinka - joga v prírode" },
-  { src: cyprusKonnosBay, alt: "Záliv Konnos na Cypre", caption: "Cyprus – pobrežie" },
-  { src: "https://www.zadarvillas.com/photos/villas/galleries/22082024130701_dsc-5122.jpg", alt: "Villa Quince v Chorvátsku", caption: "Chorvátsko - bazén" },
+  { src: "/images/blatinka/group.webp", alt: "Skupina žien s rukami hore na pobyte Blatinka Roots", caption: "Blatinka - joga v prírode", position: "object-center" },
+  { src: radostNaPlazi.url, alt: "Skupina žien usmievajúcich sa pri mori na pobreží", caption: "Radosť na pláži", position: "object-[center_60%]" },
+  { src: troskuJogy.url, alt: "Cvičenie jogy pri bazéne počas pobytu", caption: "Trošku jogy", position: "object-[center_65%]" },
+  { src: cyprusPlaz.url, alt: "Dve ženy sediace v objatí na piesočnatej pláži na Cypre", caption: "Cyprus – pláž", position: "object-top" },
+  { src: taktoSaMame.url, alt: "Žena s rukami zdvihnutými k oblohe na skalnatom pobreží pri mori", caption: "Takto sa máme", position: "object-[center_55%]" },
 ];
 
 const GallerySection = () => {
@@ -58,7 +55,7 @@ const GallerySection = () => {
               <img
                 src={image.src}
                 alt={image.alt}
-                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                className={`w-full h-full object-cover ${image.position} transition-transform duration-500 group-hover:scale-110`}
               />
               <div className="absolute inset-0 bg-foreground/0 group-hover:bg-foreground/40 transition-colors duration-300" />
               <div className="absolute inset-0 flex items-end p-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
