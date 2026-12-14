@@ -230,7 +230,7 @@ Každé ráno máme v ponuke vedenú meditáciu  a dychové cvičenia v lone pr
 
 Popoludnia venujeme objavovaniu krás okolia – nenáročné prechádzky, náučné chodníky, Bystrianská jaskyňa, Farma Javor s domácimi produktami od miestnych ovečiek a kozičiek, či Černohorská železnička. Na jazere si môžete vyskúšať paddleboarding a po aktívnom dni relaxovať vo fínskej saune alebo vonkajších vyhrievaných kadiach s vírivkou.
 
-Večery strávime spoločne s témami, ktoré aktuálne riešime v našich životoch. Dozvieme sa viac o tom ako budovať svoju mentálnu odolnosť,  prečo je dôležitá práca s pozornosťou a budeme hľadať odpovede na dôležité otázky: do akej miery dokážem ovplyvniť svoje vlastné šťastie a spokojnosť a aké praktické nástroje mám k tomu k dispozícii?\n\nJogový pobyt Krpáčovo Soul si môžete objednať do 31. marca 2026.`,
+Večery strávime spoločne s témami, ktoré aktuálne riešime v našich životoch. Dozvieme sa viac o tom ako budovať svoju mentálnu odolnosť,  prečo je dôležitá práca s pozornosťou a budeme hľadať odpovede na dôležité otázky: do akej miery dokážem ovplyvniť svoje vlastné šťastie a spokojnosť a aké praktické nástroje mám k tomu k dispozícii?\n\nPobyt Krpáčovo Soul si môžete objednať do 31. marca 2027. `,
     dailySchedule: [
       { time: "7:00", activity: "Vedená meditácia a dychové cvičenia" },
       { time: "8:00", activity: "Hatha joga" },
