@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { useParams, Link, useNavigate } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
-import { ArrowLeft, MapPin, Calendar, Users, Check, Clock, Plane, Car } from "lucide-react";
+import { ArrowLeft, MapPin, Calendar, Users, Check, Plane, Car } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import NavigationHeader from "@/components/NavigationHeader";
 import FooterSection from "@/components/FooterSection";
@@ -195,31 +195,6 @@ const RetreatDetail = () => {
           <div className="prose prose-lg max-w-none text-muted-foreground leading-relaxed">
             {retreat.description.split('\n\n').map((paragraph, index) => (
               <p key={index} className={`mb-6 ${paragraph.trim().startsWith('Tento pobyt si môžete objednať') || paragraph.trim().startsWith('Jogový pobyt') ? 'font-bold' : ''}`}>{paragraph}</p>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="py-16 md:py-24 bg-background">
-        <div className="container max-w-4xl mx-auto px-6">
-          <p className="text-primary uppercase tracking-[0.2em] text-sm mb-4 font-sans text-center">
-            Vzorový rozvrh
-          </p>
-          <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-12 text-center">
-            Deň v raji
-          </h2>
-          <div className="space-y-4">
-            {retreat.dailySchedule.map((item, index) => (
-              <div 
-                key={index}
-                className="flex items-center gap-4 p-4 bg-card rounded-xl border border-primary/10"
-              >
-                <div className="flex items-center gap-2 min-w-[100px] text-primary">
-                  <Clock className="w-4 h-4" />
-                  <span className="text-sm font-medium">{item.time}</span>
-                </div>
-                <span className="text-foreground">{item.activity}</span>
-              </div>
             ))}
           </div>
         </div>
