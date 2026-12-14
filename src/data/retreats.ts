@@ -13,6 +13,11 @@ import apuliaGallery15 from "@/assets/apulia-galeria-15.jpeg.asset.json";
 import apuliaGallery13 from "@/assets/apulia-galeria-13.jpeg.asset.json";
 import apuliaGallery19 from "@/assets/apulia-galeria-19.jpeg.asset.json";
 import apuliaGallery16 from "@/assets/apulia-galeria-16.jpeg.asset.json";
+import apuliaGallery12 from "@/assets/apulia-galeria-12.jpeg.asset.json";
+import apuliaGallery11 from "@/assets/apulia-galeria-11.jpeg.asset.json";
+import apuliaGallery8 from "@/assets/apulia-galeria-8.jpeg.asset.json";
+import apuliaGallery3 from "@/assets/apulia-galeria-3.jpeg.asset.json";
+import apuliaGallery20 from "@/assets/apulia-galeria-20.jpeg.asset.json";
 import indiaTemplePhoto from "@/assets/india-tiruvannamalai-chram.jpeg.asset.json";
 import indiaCoastPhoto from "@/assets/india-pobrezie-vyrovnane.jpeg.asset.json";
 import indiaGallery12 from "@/assets/india-galeria-12.jpg.asset.json";
@@ -436,7 +441,7 @@ Pobyt si môžete objednať najneskôr do 31. mája 2027.
       "Kurátorové výlety a návšteva pútnického miesta Monte Sant'Angelo",
     ],
     heroImage: apuliaPhoto.url,
-    galleryImages: [apuliaGallery14.url, apuliaGallery6.url, apuliaGallery15.url, apuliaGallery13.url, apuliaGallery19.url, apuliaGallery16.url],
+    galleryImages: [apuliaGallery14.url, apuliaGallery6.url, apuliaGallery15.url, apuliaGallery13.url, apuliaGallery19.url, apuliaGallery16.url, apuliaGallery12.url, apuliaGallery11.url, apuliaGallery8.url, apuliaGallery3.url, apuliaGallery20.url],
   },
   {
     id: "india-tiruvannamalai",
