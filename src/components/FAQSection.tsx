@@ -29,7 +29,7 @@ const faqs = [
   },
   {
     question: "Aká je vaša politika zrušenia?",
-    answer: "Plná refundácia je k dispozícii 30 a viac dní pred začiatkom pobytu. Zrušenia do 30 dní dostávajú 0% refundáciu.",
+    answer: "V prípade leteckých zájazdov, platí 70% refundácia 30 a viac dní pred začiatkom pobytu a 0% refundáciu v prípade zrušenia do 30 dní. V prípade nájdenia náhradníka vám celú sumu vrátime.\u00a0\nPre pobyty na Slovensku je refundácia 50% v prípade zrušenia 30 a menej dní pred začiatkom pobytu. V prípade nájdenia náhradníka vám celú sumu vrátime.\u00a0",
   },
 ];
 
