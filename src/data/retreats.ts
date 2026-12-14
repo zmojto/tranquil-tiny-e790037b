@@ -330,6 +330,7 @@ Veľkou podporou pri našej práci je krásne prostredie Podpoľania. Sme v lone
 
 
 
+Pobyt Krpáčovo Soul si môžete objednať do 31. mája 2027. 
 `,
     dailySchedule: [
       { time: "8:00", activity: "Hatha joga" },
