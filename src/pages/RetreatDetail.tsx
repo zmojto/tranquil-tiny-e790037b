@@ -229,10 +229,10 @@ const RetreatDetail = () => {
       <section className="py-16 md:py-24 bg-card">
         <div className="container max-w-4xl mx-auto px-6">
           <p className="text-primary uppercase tracking-[0.2em] text-sm mb-4 font-sans text-center">
-            Všetko čo potrebujete
+            VŠETKO ČO POTREBUJETE VEDIEŤ
           </p>
           <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-12 text-center">
-            Čo je zahrnuté
+            Čo je zahrnuté v cene
           </h2>
           <div className="grid md:grid-cols-2 gap-4">
             {retreat.inclusions.map((inclusion, index) => (
