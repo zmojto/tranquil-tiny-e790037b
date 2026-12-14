@@ -378,7 +378,7 @@ Pobyt Blatinka Roots si môžete objednať do 31. mája 2027. 
       "Vegetariánske jedlá z domácej záhrady",
       "Denné ranné jogové lekcie (hatha)",
       "Vedené meditácie a dychové cvičenia",
-      "Etikoterapia workshopy – Blatinka Roots",
+      "Etikoterapia workshopy",
       "Prístup k bazénu",
     ],
     heroImage: "/images/blatinka/main.jpg",
