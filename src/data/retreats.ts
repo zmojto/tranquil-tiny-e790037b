@@ -6,6 +6,7 @@ import galleryRoom from "@/assets/gallery-room.jpg";
 import gallerySpa from "@/assets/gallery-spa.jpg";
 import heroRetreat from "@/assets/hero-retreat.webp";
 import provencePhoto from "@/assets/provence-levandulove-pole.jpeg.asset.json";
+import apuliaPhoto from "@/assets/apulia-trulli.jpeg.asset.json";
 
 export interface DailyScheduleItem {
   time: string;
@@ -405,7 +406,7 @@ Pobyt prepojí prácu so živlom ohňa s jemnou jogovou praxou určenou aj pre �
       "Workshopy – práca so živlom ohňa",
       "Sprievodená návšteva pútnického miesta",
     ],
-    heroImage: heroRetreat,
+    heroImage: apuliaPhoto.url,
     galleryImages: [galleryMeditation, galleryNature, galleryFood, galleryPool, gallerySpa, galleryRoom],
   },
 ];
