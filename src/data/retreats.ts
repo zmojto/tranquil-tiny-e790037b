@@ -29,7 +29,7 @@ import indiaGallery10 from "@/assets/india-galeria-10.jpg.asset.json";
 import indiaGallery5 from "@/assets/india-galeria-5.jpeg.asset.json";
 import indiaGallery4 from "@/assets/india-galeria-4.jpeg.asset.json";
 import indiaGallery3 from "@/assets/india-galeria-3.jpeg.asset.json";
-import indiaGalleryI4 from "@/assets/india-galeria-i4.jpeg.asset.json";
+import indiaTempleCelebration from "@/assets/india-slavnost-v-chrame.jpeg.asset.json";
 import indiaGalleryI3 from "@/assets/india-galeria-i3.jpeg.asset.json";
 import indiaGalleryI2 from "@/assets/india-galeria-i2.jpeg.asset.json";
 import indiaTempleCourtyard from "@/assets/india-chramove-nadvorie.jpeg.asset.json";
@@ -496,7 +496,7 @@ Fascinujúcim paradoxom tohto miesta je, že uprostred všetkého toho ruchu, tr
       indiaGallery5.url,
       indiaGallery4.url,
       indiaGallery3.url,
-      indiaGalleryI4.url,
+      indiaTempleCelebration.url,
       indiaGalleryI3.url,
       indiaGalleryI2.url,
       indiaTempleCourtyard.url,
