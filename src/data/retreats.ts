@@ -316,8 +316,8 @@ Koh Samui je ostrov kontrastov – od rušných nočných trhov po tiché medita
     location: "Blatinka, Podpoľanie",
     country: "Slovensko",
     dates: "20.-22. augusta 2027",
-    price: 300,
-    spotsLeft: 10,
+    price: 270,
+    spotsLeft: 12,
     highlights: ["Etikoterapia", "Bazén", "Krása Podpoľania"],
     description: `Srdečne vás pozývame na víkendové stretnutie na Blatinke. Spoločne sa pozrieme na to, ako sme spokojní so svojim životom, tak, ako ho žijeme. Zameriame sa na programy, ktoré riadia náš život a povieme si viac o tom, ako sa stať tvorcom svojho vlastného života a nakoľko ho máme vo svojich vlastných rukách.
 
