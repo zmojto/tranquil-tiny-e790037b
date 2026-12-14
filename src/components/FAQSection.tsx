@@ -16,16 +16,16 @@ const faqs = [
     answer: "Každý pobyt zahŕňa ubytovanie, jogové lekcie, lekcie funkčného dýchania, workshopy, vedené meditácie, výlety do prírody, letenky a letiskové transfery, dopravu v mieste pobytu. V prípade záujmu rady poskytneme jednu etikoterapeutickú konzultáciu, súkromnú lekciu jogy a funkčného dýchania.",
   },
   {
+    question: "Čo nie je zahrnuté v cene pobytu?",
+    answer: "Obedy a večere nie sú zahrnuté vo všetkých pobytoch. Cena tiež nepokrýva cestovné poistenie, víza do Indie a dopravu na miesto odletu a príletu (Bratislava, Vieden).\u00a0",
+  },
+  {
     question: "Potrebujem predchádzajúce skúsenosti s jogou?",
     answer: "Predchádzajúce skúsenosti nie sú potrebné. Prispôsobujeme sa všetkým úrovniam, od úplných začiatočníkov po pokročilých praktizujúcich. Každá lekcia ponúka modifikácie prispôsobené vašej osobnej praxi. Pracujeme v malých skupinách. ",
   },
   {
     question: "Čo si mám priniesť?",
     answer: "Odporúčame pohodlné oblečenie na jogu, jogamatku, plavky, turistickú obuv, opaľovací krém a opakovane použiteľnú fľašu na vodu.",
-  },
-  {
-    question: "Čo nie je zahrnuté v cene pobytu?",
-    answer: "Obedy a večere nie sú zahrnuté vo všetkých pobytoch. Cena tiež nepokrýva cestovné poistenie, víza do Indie a dopravu na miesto odletu a príletu (Bratislava, Vieden).\u00a0",
   },
   {
     question: "Aká je vaša politika zrušenia?",
