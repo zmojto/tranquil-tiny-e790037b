@@ -15,6 +15,15 @@ import apuliaGallery19 from "@/assets/apulia-galeria-19.jpeg.asset.json";
 import apuliaGallery16 from "@/assets/apulia-galeria-16.jpeg.asset.json";
 import indiaTemplePhoto from "@/assets/india-tiruvannamalai-chram.jpeg.asset.json";
 import indiaCoastPhoto from "@/assets/india-pobrezie-vyrovnane.jpeg.asset.json";
+import indiaGallery12 from "@/assets/india-galeria-12.jpg.asset.json";
+import indiaGallery11 from "@/assets/india-galeria-11.jpg.asset.json";
+import indiaGallery10 from "@/assets/india-galeria-10.jpg.asset.json";
+import indiaGallery5 from "@/assets/india-galeria-5.jpeg.asset.json";
+import indiaGallery4 from "@/assets/india-galeria-4.jpeg.asset.json";
+import indiaGallery3 from "@/assets/india-galeria-3.jpeg.asset.json";
+import indiaGalleryI4 from "@/assets/india-galeria-i4.jpeg.asset.json";
+import indiaGalleryI3 from "@/assets/india-galeria-i3.jpeg.asset.json";
+import indiaGalleryI2 from "@/assets/india-galeria-i2.jpeg.asset.json";
 
 export interface DailyScheduleItem {
   time: string;
@@ -465,7 +474,18 @@ Fascinujúcim paradoxom tohto miesta je, že uprostred všetkého toho ruchu, tr
       "Objavovanie miestnych trhov a indickej kultúry",
     ],
     heroImage: indiaCoastPhoto.url,
-    galleryImages: [indiaTemplePhoto.url, indiaCoastPhoto.url],
+    galleryImages: [
+      indiaTemplePhoto.url,
+      indiaGallery12.url,
+      indiaGallery11.url,
+      indiaGallery10.url,
+      indiaGallery5.url,
+      indiaGallery4.url,
+      indiaGallery3.url,
+      indiaGalleryI4.url,
+      indiaGalleryI3.url,
+      indiaGalleryI2.url,
+    ],
   },
 ];
 
