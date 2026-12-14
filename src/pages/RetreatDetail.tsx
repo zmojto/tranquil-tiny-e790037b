@@ -117,7 +117,10 @@ const RetreatDetail = () => {
       <section className="relative pt-24 pb-16 md:pt-32 md:pb-24">
         <div 
           className="absolute inset-0 bg-cover bg-center"
-          style={{ backgroundImage: `url(${retreat.heroImage})` }}
+          style={{
+            backgroundImage: `url(${retreat.heroImage})`,
+            backgroundPosition: retreat.id === "apulia-gargano" ? "center 20%" : undefined,
+          }}
         >
           <div className="absolute inset-0 bg-gradient-to-b from-background/80 via-background/60 to-background" />
         </div>
