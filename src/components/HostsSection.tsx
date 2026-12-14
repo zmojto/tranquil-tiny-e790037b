@@ -26,18 +26,15 @@ const HostsSection = () => {
               Sabína a Ali vás povedú
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
-              Tešíme sa na spoločný čas s vami. Každý pobyt pripravujeme s láskou,
+              Tešíme sa na čas strávený spoločne s vami. Každý pobyt pripravujeme s láskou,
               pozornosťou a otvoreným srdcom – aby ste sa pri nás cítili
-              v bezpečí, prirodzene a uvolnene. Spolu vytvárame priestor, kde má každý z vás možnosť rásť vlastným tempom, bez potreby predchádzajúcich znalostí.{"\u00a0"}
+              v bezpečí, prirodzene a uvolnene. Spolu vytvárame priestor, kde má každý z vás možnosť rásť vlastným tempom, bez potreby predchádzajúcich znalostí a skúsenosti.{"\u00a0"}
               {"\n"}
-              <br />
-              <br />
-              V prípade záujmu, dostane každý účastník možnosť osobnej etikoterapeutickej konzultácie v cene pobytu.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
-              Sabína sa s vami podelí o svoje bohaté skúsenosti s tým, ako lepšie porozumieť sebe, zvládať výzvy každodenného života a vedome narábať svojou pozornosťou. Priblíži etikoterapiu, mindfullness a ukáže, ako ich využiť v bežnom živote.{"\u00a0"}
+              Sabína:{"\u00a0"} podelim sa s vami o svoje bohaté skúsenosti s tým, ako lepšie porozumieť sebe, zvládať výzvy každodenného života a vedome narábať so svojou pozornosťou. Priblížim vám etikoterapiu, mindfullness a ukážem, ako ich využiť v bežnom živote.{"\u00a0"}
               <br />
-              Ali vás prevedie jogovou praxou a praxou funkčného dýchania.
+              Ali: prevediem vás jogovou praxou a praxou funkčného dýchania.
               <br />
               <br />
             </p>
