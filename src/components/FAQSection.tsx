@@ -9,7 +9,7 @@ import {
 const faqs = [
   {
     question: "Aký je rozdiel medzi jednotlivými pobytmi?",
-    answer: "Zatiaľ čo všetky pobyty zahŕňajú rovnaký základný zážitok (denná joga, meditácia, workshopy, organické jedlá), každá destinácia ponúka jedinečné kultúrne zážitky. Cyprus ponúka krásne pláže, Podpoľanie vyniká množstvom lesov a minerálnych prameňov, ale aj ľudovou kultúrou a Krpáčovo a Necpaly rozľahlými pláňami a túrami po Národnych parkoch Nízke Tatry a Veľká Fatra. Okrem prírodnych a kultúrnych inakosti sú pobyty rôzne dlhé.",
+    answer: "Základný rozdiel je v dĺžke pobytu. Pripravili sme pre vás kratšie aj dlhšie pobyty. Ďalší rozdiel je v programe, ten závisí od destinácie. Pri každom pobyte je však možnosť venovať sa joge, funkčnému dýchaniu a práci s nastavením mysle.",
   },
   {
     question: "Čo nie je zahrnuté v balíku pobytu?",
