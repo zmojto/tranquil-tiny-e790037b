@@ -194,7 +194,7 @@ const RetreatDetail = () => {
           </h2>
           <div className="prose prose-lg max-w-none text-muted-foreground leading-relaxed">
             {retreat.description.split('\n\n').map((paragraph, index) => (
-              <p key={index} className={`mb-6 ${paragraph.trim().startsWith('Tento pobyt si môžete objednať') || paragraph.trim().startsWith('Jogový pobyt') ? 'font-bold' : ''}`}>{paragraph}</p>
+              <p key={index} className={`mb-6 ${paragraph.trim().startsWith('Tento pobyt si môžete objednať') || paragraph.trim().startsWith('Jogový pobyt') || paragraph.trim() === 'Pobyt Blatinka Roots si môžete objednať do 31. mája 2027.' ? 'font-bold' : ''}`}>{paragraph}</p>
             ))}
           </div>
         </div>
