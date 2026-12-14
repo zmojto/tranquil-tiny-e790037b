@@ -319,13 +319,18 @@ Koh Samui je ostrov kontrastov – od rušných nočných trhov po tiché medita
     price: 270,
     spotsLeft: 12,
     highlights: ["Etikoterapia", "Bazén", "Krása Podpoľania"],
-    description: `Srdečne vás pozývame na víkendové stretnutie na Blatinke. Spoločne sa pozrieme na to, ako sme spokojní so svojim životom, tak, ako ho žijeme. Zameriame sa na programy, ktoré riadia náš život a povieme si viac o tom, ako sa stať tvorcom svojho vlastného života a nakoľko ho máme vo svojich vlastných rukách.
+    description: `Sme natešené, že vám aj tento rok môžeme opäť ponúknuť našu srdcovku - víkendové stretnutie na Blatinke.
+Aj na tohtoročnom stretnutí náš čaká praktikovaná etikoterapia, pohrúženie v kruhu, zdieľania tém, ktoré aktuálne žijeme.  Kladieme si otázky a hľadáme na ne odpovede. 
 
-Budeme pracovať s našou mysľou, s jej prepojením na telo, vôľu a naše emócie. Pracujeme metódou etikoterapie, ktorá nám pomáha odkrývať pravdu o sebe samom. Budeme si spoločne klásť otázky a hľadať na ne odpovede.
+Budeme tancovať a spievať pri ohni. Hudobné nástroje sú vítané. Skvelým bonusom je bazén, ktorý máme k dispozícií. 
 
-Veľkou podporou pri našej práci je krásne prostredie Podpoľania. Sme v lone prírody v starostlivých rukách milých domácich, známych svojou skvelou kuchyňou. Stravu chystá pani domáca – chutné vegetariánske jedlá z ich vlastnej záhrady. V lete je k dispozícii bazén.
+Pracujeme s našou mysľou, s jej prepojením na telo, vôľu a naše emócie. Ponúkame cvičenie jogy a techniky funkčného dýchania. 
 
-Čaká nás cvičenie jogy, meditácie, workshopy, kúpanie v bazéne, tanec a večer pri ohni.`,
+Veľkou podporou pri našej práci je krásne prostredie Podpoľania. Sme v lone prírody v starostlivých rukách milých domácich, známych svojou skvelou kuchyňou. Stravu chystá pani domáca – chutné vegetariánske jedlá z ich vlastnej záhrady.
+
+
+
+`,
     dailySchedule: [
       { time: "8:00", activity: "Hatha joga" },
       { time: "9:00", activity: "Raňajky" },
