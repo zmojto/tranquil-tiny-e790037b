@@ -262,13 +262,13 @@ Villa Lucilla sa nachádza v tichej časti Protarasu (Anthorina Gardens), len kr
     price: 420,
     spotsLeft: 0,
     highlights: ["Koliba pri jazere", "Paddleboarding", "Sauna a wellness"],
-    description: `Doprajte si pokojný pobyt v srdci Nízkych Tatier, v malebnom Krpáčove. Čakajú vás štyri dni v objatí prírody, naplnené hlbokým oddychom a obnovou. Ubytovanie je v trojlôžkových a štvorlôžkových izbách v kolibe priamo pri jazere.
+    description: `Doprajeme si pokojný pobyt v srdci Nízkych Tatier, v malebnom Krpáčove. Štyri dni v objatí prírody, pri Krpáčovskom jazere, obkolesení smrekovými lesmi. Ubytovanie je v trojlôžkových a štvorlôžkových izbách v kolibe priamo pri jazere.
 
-Každé ráno začína vedenou meditáciou a dychovými cvičeniami v lone prírody, po ktorých nasleduje hatha joga - jemná, pomalá prax s dlhším zotrvaním v pozíciách prináša hlboké uvoľnenie, regeneráciu a úľavu od napätia. Pomáha znižovať stres, uvoľniť telo a upokojiť myseľ.
+Každé ráno máme v ponuke vedenú meditáciu  a dychové cvičenia v lone prírody. Nasleduje hatha joga - jemná, pomalá prax s dlhším zotrvaním v pozíciách, ktorá prináša hlboké uvoľnenie, regeneráciu a úľavu od napätia. Pomáha znižovať stres, uvoľniť telo a upokojiť myseľ. Alebo možno bude príjemnejšia prechádzka v lese či kúpanie v jazere? Prípadne káva na terase? Výber je na vás :) 
 
-Popoludnia sú venované objavovaniu krás okolia – nenáročné prechádzky, náučné chodníky, Bystrianská jaskyňa, Farma Javor či Černohorská železnička. Na jazere si môžete vyskúšať paddleboarding a po aktívnom dni relaxovať vo fínskej saune alebo vonkajších vyhrievaných kadiach s vírivkou.
+Popoludnia venujeme objavovaniu krás okolia – nenáročné prechádzky, náučné chodníky, Bystrianská jaskyňa, Farma Javor s domácimi produktami od miestnych ovečiek a kozičiek, či Černohorská železnička. Na jazere si môžete vyskúšať paddleboarding a po aktívnom dni relaxovať vo fínskej saune alebo vonkajších vyhrievaných kadiach s vírivkou.
 
-Večery patria workshopom na tému Práca s pozornosťou, Mentálna odolnosť - séria inšpiratívnych prednášok z etikoterapie vám prinesie nový pohľad na váš každodenný život a vnútorné prežívanie. Spoločne sa ponoríme do témy mentálnej odolnosti a životnej spokojnosti a budeme hľadať odpovede na dôležité otázky: Do akej miery dokážem ovplyvniť svoje vlastné šťastie? A aké praktické nástroje mám k dispozícii, aby som na ňom mohla aktívne pracovať? \n\nJogový pobyt Krpáčovo Soul si môžete objednať do 20. júna 2026.`,
+Večery strávime spoločne s témami, ktoré aktuálne riešime v našich životoch. Dozvieme sa viac o tom ako budovať svoju mentálnu odolnosť,  prečo je dôležitá práca s pozornosťou a budeme hľadať odpovede na dôležité otázky: do akej miery dokážem ovplyvniť svoje vlastné šťastie a spokojnosť a aké praktické nástroje mám k tomu k dispozícii?\n\nJogový pobyt Krpáčovo Soul si môžete objednať do 20. júna 2026.`,
     dailySchedule: [
       { time: "7:00", activity: "Vedená meditácia a dychové cvičenia" },
       { time: "8:00", activity: "Hatha joga" },
