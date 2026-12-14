@@ -190,11 +190,11 @@ Pobyt si môžete objednať najneskôr do 30. apríla 2027. 
       { time: "20:00", activity: "Spoločná večera" },
     ],
     inclusions: [
-      "8 nocí ubytovania v provensálskom dome",
+      "7 nocí ubytovania vo vile s bazénom",
       "Všetky jedlá z miestnych a sezónnych surovín",
       "Denné jogové a meditačné lekcie",
       "Túry v alpskej prírode",
-      "Návšteva levanduľových polí",
+      "Letenky a doprava vo Francúzsku",
       "Workshopy a sprievodné aktivity",
     ],
     heroImage: provencePhoto.url,
