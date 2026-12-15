@@ -246,7 +246,7 @@ const RetreatDetail = () => {
                 <img 
                   src={image} 
                   alt={`${retreat.name} galéria obrázok ${index + 1}`}
-                  className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
+                  className={`w-full h-full object-cover hover:scale-105 transition-transform duration-300 ${retreat.galleryTopAnchoredImages?.includes(image) ? "origin-top" : ""}`}
                 />
               </div>
             ))}

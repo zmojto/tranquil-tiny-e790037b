@@ -69,6 +69,8 @@ export interface Retreat {
   inclusions: string[];
   heroImage: string;
   galleryImages: string[];
+  /** Gallery photos whose important detail sits at the top edge; their hover zoom is anchored there. */
+  galleryTopAnchoredImages?: string[];
   travelInfo?: TravelInfo;
 }
 
@@ -494,6 +496,7 @@ Fascinujúcim paradoxom tohto miesta je, že uprostred všetkého toho ruchu, tr
       indiaRamanasramEntrance.url,
       indiaTempleStatue.url,
     ],
+    galleryTopAnchoredImages: [indiaRamanasramEntrance.url],
   },
 ];
 
