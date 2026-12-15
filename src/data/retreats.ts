@@ -421,7 +421,10 @@ Jaskyňa na Gargane nie je osamelým bodom na mape. Leží priamo na legendárne
 Pobyt prepojí prácu so živlom ohňa s jemnou jogovou praxou určenou aj pre úplných začiatočníkov. Spoločne budeme objavovať posvätné miesta, meditovať a vnímať silu tohto výnimočného prostredia, kde sa história, spiritualita a príroda stretávajú v jedinečnej harmónii.
 
  
- Veľkosť skupiny je 12 osôb. V cene je zahrnuté ubytovanie vo vile s bazénom, s raňajkami, letenky, transfer z letiska v Taliansku, miestna doprava, organizácia a v prípade záujmu individuálne konzultácie (etikoterapia, funkčné dýchanie, joga). V cene nie je zahrnutý transfer na letisko do Bratislavy, cestovné poistenie, obedy a večere.`,
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Veľkosť skupiny je 12 osôb. V cene je zahrnuté ubytovanie vo vile s bazénom, s raňajkami, letenky, transfer z letiska v Taliansku, miestna doprava, organizácia a v prípade záujmu individuálne konzultácie (etikoterapia, funkčné dýchanie, joga). V cene nie je zahrnutý transfer na letisko do Bratislavy, cestovné poistenie, obedy a večere.`,
     bookingDeadlineText: "Pobyt si môžete objednať najneskôr do 31. mája 2027.",
     dailySchedule: [
       { time: "7:00", activity: "Vedená meditácia a dychové cvičenia" },
