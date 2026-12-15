@@ -39,6 +39,7 @@ import indiaTempleStatue from "@/assets/india-chram-farebna-socha.jpeg.asset.jso
 import blatinkaGallery1 from "@/assets/blatinka-galeria-1.jpeg.asset.json";
 import blatinkaGalleryFeet from "@/assets/blatinka-galeria-nohy.jpeg.asset.json";
 import krpacovoHerbBasket from "@/assets/krpacovo-kosik-bylin.jpeg.asset.json";
+import krpacovoSheepMeadow from "@/assets/krpacovo-ovecky-na-luke.jpeg.asset.json";
 
 export interface DailyScheduleItem {
   time: string;
@@ -288,7 +289,7 @@ Večery strávime spoločne s témami, ktoré aktuálne riešime v našich živo
       "/images/krpacovo-jazero.jpg",
       krpacovoHerbBasket.url,
       "/images/krpacovo-sup.webp",
-      "https://i2.wp.com/www.polianka.sk/wp-content/uploads/2017/08/Polianka_Koliba_Jan2019_lowres_020-2.jpg?fit=1920%2C1280&ssl=1",
+      krpacovoSheepMeadow.url,
       "https://i1.wp.com/www.polianka.sk/wp-content/uploads/2022/02/Polianka_wellness_lowres_004.jpg?fit=1920%2C1280&ssl=1",
       "/images/krpacovo-chata.webp",
     ],
