@@ -163,6 +163,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://samavesa.sk/blog/provensalsko-umenie-zit-na-francuzskom-juhu</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://samavesa.sk/blog/krpacovo-skryte-utocisko-nizkych-tatier</loc>
     <lastmod>2026-06-08</lastmod>
     <changefreq>monthly</changefreq>
@@ -189,6 +195,12 @@
   <url>
     <loc>https://samavesa.sk/blog/murvica-pri-zadare-pokojna-tvar-chorvatskeho-pobrezia</loc>
     <lastmod>2026-06-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://samavesa.sk/blog/tiruvannamalai</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
