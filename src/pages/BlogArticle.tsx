@@ -163,7 +163,7 @@ const BlogArticle = () => {
               src={article.cover_image_url}
               alt={article.title}
               className="w-full h-full object-cover"
-              style={article.slug === "provensalsko-umenie-zit-na-francuzskom-juhu" ? { objectPosition: "center 20%" } : undefined}
+              style={article.slug === "provensalsko-umenie-zit-na-francuzskom-juhu" ? { objectPosition: "center 35%" } : undefined}
             />
           </div>
         </div>
