@@ -34,6 +34,7 @@ import indiaGalleryI3 from "@/assets/india-galeria-i3.jpeg.asset.json";
 import indiaGalleryI2 from "@/assets/india-galeria-i2.jpeg.asset.json";
 import indiaTempleCourtyard from "@/assets/india-chramove-nadvorie.jpeg.asset.json";
 import indiaStoneTemple from "@/assets/india-kamenny-chram.jpeg.asset.json";
+import indiaRamanasramEntrance from "@/assets/india-ramanasram-vstup-vyrovnany.jpeg.asset.json";
 import blatinkaGallery1 from "@/assets/blatinka-galeria-1.jpeg.asset.json";
 import blatinkaGalleryFeet from "@/assets/blatinka-galeria-nohy.jpeg.asset.json";
 
@@ -489,6 +490,7 @@ Fascinujúcim paradoxom tohto miesta je, že uprostred všetkého toho ruchu, tr
       indiaGalleryI2.url,
       indiaTempleCourtyard.url,
       indiaStoneTemple.url,
+      indiaRamanasramEntrance.url,
     ],
   },
 ];
