@@ -456,6 +456,7 @@ Arunáčala je v hinduistickej tradícii považovaná za manifestáciu boha Šiv
 Tiruvannamalai však nie je len o spiritualite. Je aj o radosti z obyčajného života. O rannom čaji masala, čerstvých kokosoch, jedle podávanom na banánových listoch, vôni korenín, farebných trhoch a spontánnych stretnutiach s ľuďmi. O teplých decembrových dňoch, pomalých ránach, joge, rozhovoroch a večeroch pod indickou oblohou.
 
 Fascinujúcim paradoxom tohto miesta je, že uprostred všetkého toho ruchu, trúbenia rikší, farieb a neutíchajúceho života môžeme objaviť pozoruhodný pokoj. Začíname si uvedomovať, že ticho nemusí byť neprítomnosťou zvukov a že vnútorný pokoj nemusí byť podmienený tým, čo sa odohráva okolo nás.`,
+    bookingDeadlineText: "Pobyt si môžete objednať najneskôr do 31. júla 2027.",
     dailySchedule: [
       { time: "6:30", activity: "Ranná meditácia" },
       { time: "7:30", activity: "Jemná hatha joga" },
