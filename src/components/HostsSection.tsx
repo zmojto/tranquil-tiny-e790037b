@@ -32,9 +32,10 @@ const HostsSection = () => {
               {"\n"}
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
-              Sabína:{"\u00a0"} podelim sa s vami o svoje bohaté skúsenosti s tým, ako lepšie porozumieť sebe, zvládať výzvy každodenného života a vedome narábať so svojou pozornosťou. Priblížim vám etikoterapiu, mindfullness a ukážem, ako ich využiť v bežnom živote.{"\u00a0"}
+              Sabína:{"\u00a0"} podelím sa s vami o svoje bohaté skúsenosti s tým, ako lepšie porozumieť sebe, zvládať výzvy každodenného života a vedome narábať so svojou pozornosťou. Priblížim vám etikoterapiu, mindfullness a ukážem, ako ich využiť v bežnom živote.{"\u00a0"}{"\n"}
               <br />
               Ali: prevediem vás jogovou praxou a praxou funkčného dýchania.
+              <br />
               <br />
               <br />
             </p>
