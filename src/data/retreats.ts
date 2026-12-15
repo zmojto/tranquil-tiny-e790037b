@@ -178,9 +178,10 @@ Dovolenka na francúzskom juhu ale predovšetkým chutí. Na miestnych trhoch, l
 
 
 
-Veľkosť skupiny je 12 osôb.
-V cene je zahrnuté ubytovanie vo vile s bazénom, s raňajkami, letenky, transfer z letiska vo Francúzsku, miestna doprava, organizácia a v prípade záujmu individuálne konzultácie (etikoterapia, funkčné dýchanie, joga). 
-V cene nie je zahrnuté transfer na letisko do Viedne, cestovné poistenie, obedy a večere.`,
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Veľkosť skupiny je 12 osôb. V cene je zahrnuté ubytovanie vo vile s bazénom, s raňajkami, letenky, transfer z letiska vo Francúzsku, miestna doprava, organizácia a v prípade záujmu individuálne konzultácie (etikoterapia, funkčné dýchanie, joga).  V cene nie je zahrnuté transfer na letisko do Viedne, cestovné poistenie, obedy a večere.`,
     bookingDeadlineText: "Pobyt si môžete objednať najneskôr do 30. apríla 2027.",
     dailySchedule: [
       { time: "7:30", activity: "Ranná meditácia v záhrade" },
