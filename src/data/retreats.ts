@@ -434,7 +434,7 @@ Veľkosť skupiny je 12 osôb. V cene je zahrnuté ubytovanie vo vile s bazénom
       "Denné jogové lekcie pre začiatočníkov",
       "Vedené meditácie a dychové cvičenia",
       "Workshopy – práca so živlom ohňa",
-      "Kurátorové výlety a návšteva pútnického miesta Monte Sant'Angelo",
+      "Kurátorske výlety a návšteva pútnického miesta Monte Sant'Angelo",
     ],
     heroImage: apuliaPhoto.url,
     galleryImages: [apuliaGallery14.url, apuliaGallery6.url, apuliaGallery15.url, apuliaGallery13.url, apuliaGallery19.url, apuliaGallery16.url, apuliaGallery12.url, apuliaGallery11.url, apuliaGallery8.url, apuliaGallery3.url, apuliaGallery20.url],
