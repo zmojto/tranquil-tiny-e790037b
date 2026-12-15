@@ -192,7 +192,7 @@ V cene nie je zahrnuté transfer na letisko do Viedne, cestovné poistenie, obed
       "7 nocí ubytovania vo vile s bazénom",
       "Individuálna etikoterapeutická konzultácia ",
       "Denné jogové a meditačné lekcie",
-      "Kurátorský zostavené poznávacie výlety",
+      "Kurátorsky zostavené poznávacie výlety",
       "Letenky a doprava vo Francúzsku",
       "Workshopy a sprievodné aktivity",
     ],
