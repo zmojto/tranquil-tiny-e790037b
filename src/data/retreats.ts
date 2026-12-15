@@ -62,6 +62,7 @@ export interface Retreat {
   spotsLeft: number;
   highlights: string[];
   description: string;
+  bookingDeadlineText?: string;
   dailySchedule: DailyScheduleItem[];
   inclusions: string[];
   heroImage: string;
@@ -175,15 +176,8 @@ Dovolenka na francúzskom juhu ale predovšetkým chutí. Na miestnych trhoch, l
 
 Veľkosť skupiny je 12 osôb.
 V cene je zahrnuté ubytovanie vo vile s bazénom, s raňajkami, letenky, transfer z letiska vo Francúzsku, miestna doprava, organizácia a v prípade záujmu individuálne konzultácie (etikoterapia, funkčné dýchanie, joga). 
-V cene nie je zahrnuté transfer na letisko do Viedne, cestovné poistenie, obedy a večere.  
-
-
-
-
-Pobyt si môžete objednať najneskôr do 30. apríla 2027. 
-
-
-`,
+V cene nie je zahrnuté transfer na letisko do Viedne, cestovné poistenie, obedy a večere.`,
+    bookingDeadlineText: "Pobyt si môžete objednať najneskôr do 30. apríla 2027.",
     dailySchedule: [
       { time: "7:30", activity: "Ranná meditácia v záhrade" },
       { time: "8:00", activity: "Hatha joga (90 min)" },
@@ -260,7 +254,8 @@ Každé ráno máme v ponuke vedenú meditáciu  a dychové cvičenia v lone pr
 
 Popoludnia venujeme objavovaniu krás okolia – nenáročné prechádzky, náučné chodníky, Bystrianská jaskyňa, Farma Javor s domácimi produktami od miestnych ovečiek a kozičiek, či Černohorská železnička. Na jazere si môžete vyskúšať paddleboarding a po aktívnom dni relaxovať vo fínskej saune alebo vonkajších vyhrievaných kadiach s vírivkou.
 
-Večery strávime spoločne s témami, ktoré aktuálne riešime v našich životoch. Dozvieme sa viac o tom ako budovať svoju mentálnu odolnosť,  prečo je dôležitá práca s pozornosťou a budeme hľadať odpovede na dôležité otázky: do akej miery dokážem ovplyvniť svoje vlastné šťastie a spokojnosť a aké praktické nástroje mám k tomu k dispozícii?\n\nPobyt Krpáčovo Soul si môžete objednať do 31. marca 2027. `,
+Večery strávime spoločne s témami, ktoré aktuálne riešime v našich životoch. Dozvieme sa viac o tom ako budovať svoju mentálnu odolnosť,  prečo je dôležitá práca s pozornosťou a budeme hľadať odpovede na dôležité otázky: do akej miery dokážem ovplyvniť svoje vlastné šťastie a spokojnosť a aké praktické nástroje mám k tomu k dispozícii?`,
+    bookingDeadlineText: "Pobyt Krpáčovo Soul si môžete objednať do 31. marca 2027.",
     dailySchedule: [
       { time: "7:00", activity: "Vedená meditácia a dychové cvičenia" },
       { time: "8:00", activity: "Hatha joga" },
@@ -360,10 +355,8 @@ Veľkou podporou pri našej práci je krásne prostredie Podpoľania. Sme v lone
 -----------------------------------------------------------------------------------------------------------------------------------------
 
 
-Veľkosť skupiny je 12 osôb. V cene je zahrnuté ubytovanie s plnou penziou, organizácia a v prípade záujmu individuálne konzultácie (etikoterapia, funkčné dýchanie, joga). 
-
-Pobyt Blatinka Roots si môžete objednať do 31. mája 2027. 
-`,
+Veľkosť skupiny je 12 osôb. V cene je zahrnuté ubytovanie s plnou penziou, organizácia a v prípade záujmu individuálne konzultácie (etikoterapia, funkčné dýchanie, joga).`,
+    bookingDeadlineText: "Pobyt Blatinka Roots si môžete objednať do 31. mája 2027.",
     dailySchedule: [
       { time: "8:00", activity: "Hatha joga" },
       { time: "9:00", activity: "Raňajky" },
@@ -423,14 +416,8 @@ Jaskyňa na Gargane nie je osamelým bodom na mape. Leží priamo na legendárne
 Pobyt prepojí prácu so živlom ohňa s jemnou jogovou praxou určenou aj pre úplných začiatočníkov. Spoločne budeme objavovať posvätné miesta, meditovať a vnímať silu tohto výnimočného prostredia, kde sa história, spiritualita a príroda stretávajú v jedinečnej harmónii.
 
  
-Veľkosť skupiny je 12 osôb. V cene je zahrnuté ubytovanie vo vile s bazénom, s raňajkami, letenky, transfer z letiska v Taliansku, miestna doprava, organizácia a v prípade záujmu individuálne konzultácie (etikoterapia, funkčné dýchanie, joga). V cene nie je zahrnuté transfer na letisko do Bratislavy, cestovné poistenie, obedy a večere.  
-
-
-Pobyt si môžete objednať najneskôr do 31. mája 2027.
-
-
-
-`,
+Veľkosť skupiny je 12 osôb. V cene je zahrnuté ubytovanie vo vile s bazénom, s raňajkami, letenky, transfer z letiska v Taliansku, miestna doprava, organizácia a v prípade záujmu individuálne konzultácie (etikoterapia, funkčné dýchanie, joga). V cene nie je zahrnuté transfer na letisko do Bratislavy, cestovné poistenie, obedy a večere.`,
+    bookingDeadlineText: "Pobyt si môžete objednať najneskôr do 31. mája 2027.",
     dailySchedule: [
       { time: "7:00", activity: "Vedená meditácia a dychové cvičenia" },
       { time: "8:00", activity: "Joga pre začiatočníkov" },
