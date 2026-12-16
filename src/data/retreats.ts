@@ -5,41 +5,41 @@ import galleryPool from "@/assets/gallery-pool.jpg";
 import galleryRoom from "@/assets/gallery-room.jpg";
 import gallerySpa from "@/assets/gallery-spa.jpg";
 import heroRetreat from "@/assets/hero-retreat.webp";
-import provencePhoto from "@/assets/provence-levandulove-pole.jpeg.asset.json";
-import provenceGalleryLavender from "@/assets/provence-galeria-levandula.jpeg.asset.json";
-import provenceGalleryVillage from "@/assets/provence-galeria-dedinka.jpeg.asset.json";
-import provenceGalleryMarket from "@/assets/provence-galeria-3.jpeg.asset.json";
-import apuliaPhoto from "@/assets/apulia-trulli.jpeg.asset.json";
-import apuliaGallery14 from "@/assets/apulia-galeria-14.jpeg.asset.json";
-import apuliaGallery6 from "@/assets/apulia-galeria-6.jpeg.asset.json";
-import apuliaGallery15 from "@/assets/apulia-galeria-15.jpeg.asset.json";
-import apuliaGallery13 from "@/assets/apulia-galeria-13.jpeg.asset.json";
-import apuliaGallery19 from "@/assets/apulia-galeria-19.jpeg.asset.json";
-import apuliaGallery16 from "@/assets/apulia-galeria-16.jpeg.asset.json";
-import apuliaGallery12 from "@/assets/apulia-galeria-12.jpeg.asset.json";
-import apuliaGallery11 from "@/assets/apulia-galeria-11.jpeg.asset.json";
-import apuliaGallery8 from "@/assets/apulia-galeria-8.jpeg.asset.json";
-import apuliaGallery3 from "@/assets/apulia-galeria-3.jpeg.asset.json";
-import apuliaGallery20 from "@/assets/apulia-galeria-20.jpeg.asset.json";
-import indiaTemplePhoto from "@/assets/india-tiruvannamalai-chram.jpeg.asset.json";
-import indiaCoastPhoto from "@/assets/india-pobrezie-vyrovnane.jpeg.asset.json";
-import indiaGallery12 from "@/assets/india-galeria-12.jpg.asset.json";
-import indiaGallery11 from "@/assets/india-galeria-11.jpg.asset.json";
-import indiaGallery10 from "@/assets/india-galeria-10.jpg.asset.json";
-import indiaGallery5 from "@/assets/india-galeria-5.jpeg.asset.json";
-import indiaGallery4 from "@/assets/india-galeria-4.jpeg.asset.json";
-import indiaGallery3 from "@/assets/india-galeria-3.jpeg.asset.json";
-import indiaTempleCelebration from "@/assets/india-slavnost-v-chrame.jpeg.asset.json";
-import indiaGalleryI3 from "@/assets/india-galeria-i3.jpeg.asset.json";
-import indiaGalleryI2 from "@/assets/india-galeria-i2.jpeg.asset.json";
-import indiaTempleCourtyard from "@/assets/india-chramove-nadvorie.jpeg.asset.json";
-import indiaStoneTemple from "@/assets/india-kamenny-chram.jpeg.asset.json";
-import indiaRamanasramEntrance from "@/assets/india-ramanasram-brana-cely-napis.jpeg.asset.json";
-import indiaTempleStatue from "@/assets/india-chram-farebna-socha.jpeg.asset.json";
-import blatinkaGallery1 from "@/assets/blatinka-galeria-1.jpeg.asset.json";
-import blatinkaGalleryFeet from "@/assets/blatinka-galeria-nohy.jpeg.asset.json";
-import krpacovoHerbBasket from "@/assets/krpacovo-kosik-bylin.jpeg.asset.json";
-import krpacovoSheepMeadow from "@/assets/krpacovo-ovecky-na-luke.jpeg.asset.json";
+const provencePhoto = "/images/provence-levandulove-pole.webp";
+const provenceGalleryLavender = "/images/provence-galeria-levandula.webp";
+const provenceGalleryVillage = "/images/provence-galeria-dedinka.webp";
+const provenceGalleryMarket = "/images/provence-galeria-3.webp";
+const apuliaPhoto = "/images/apulia-trulli.webp";
+const apuliaGallery14 = "/images/apulia-galeria-14.webp";
+const apuliaGallery6 = "/images/apulia-galeria-6.webp";
+const apuliaGallery15 = "/images/apulia-galeria-15.webp";
+const apuliaGallery13 = "/images/apulia-galeria-13.webp";
+const apuliaGallery19 = "/images/apulia-galeria-19.webp";
+const apuliaGallery16 = "/images/apulia-galeria-16.webp";
+const apuliaGallery12 = "/images/apulia-galeria-12.webp";
+const apuliaGallery11 = "/images/apulia-galeria-11.webp";
+const apuliaGallery8 = "/images/apulia-galeria-8.webp";
+const apuliaGallery3 = "/images/apulia-galeria-3.webp";
+const apuliaGallery20 = "/images/apulia-galeria-20.webp";
+const indiaTemplePhoto = "/images/india-tiruvannamalai-chram.webp";
+const indiaCoastPhoto = "/images/india-pobrezie-vyrovnane.webp";
+const indiaGallery12 = "/images/india-galeria-12.webp";
+const indiaGallery11 = "/images/india-galeria-11.webp";
+const indiaGallery10 = "/images/india-galeria-10.webp";
+const indiaGallery5 = "/images/india-galeria-5.webp";
+const indiaGallery4 = "/images/india-galeria-4.webp";
+const indiaGallery3 = "/images/india-galeria-3.webp";
+const indiaTempleCelebration = "/images/india-slavnost-v-chrame.webp";
+const indiaGalleryI3 = "/images/india-galeria-i3.webp";
+const indiaGalleryI2 = "/images/india-galeria-i2.webp";
+const indiaTempleCourtyard = "/images/india-chramove-nadvorie.webp";
+const indiaStoneTemple = "/images/india-kamenny-chram.webp";
+const indiaRamanasramEntrance = "/images/india-ramanasram-brana-cely-napis.webp";
+const indiaTempleStatue = "/images/india-chram-farebna-socha.webp";
+const blatinkaGallery1 = "/images/blatinka-galeria-1.webp";
+const blatinkaGalleryFeet = "/images/blatinka-galeria-nohy.webp";
+const krpacovoHerbBasket = "/images/krpacovo-kosik-bylin.webp";
+const krpacovoSheepMeadow = "/images/krpacovo-ovecky-na-luke.webp";
 
 export interface DailyScheduleItem {
   time: string;
@@ -203,8 +203,8 @@ Veľkosť skupiny je 12 osôb. V cene je zahrnuté ubytovanie vo vile s bazénom
       "Letenky a doprava vo Francúzsku",
       "Workshopy a sprievodné aktivity",
     ],
-    heroImage: provencePhoto.url,
-    galleryImages: [provenceGalleryLavender.url, provenceGalleryVillage.url, provenceGalleryMarket.url],
+    heroImage: provencePhoto,
+    galleryImages: [provenceGalleryLavender, provenceGalleryVillage, provenceGalleryMarket],
   },
   {
     id: "portugal-soul",
@@ -287,9 +287,9 @@ Večery strávime spoločne s témami, ktoré aktuálne riešime v našich živo
     heroImage: "https://i1.wp.com/www.polianka.sk/wp-content/uploads/2017/08/CountryKrpacovo2014_top58_35-1024x683.jpg?fit=1024%2C683&ssl=1",
     galleryImages: [
       "/images/krpacovo-jazero.jpg",
-      krpacovoHerbBasket.url,
+      krpacovoHerbBasket,
       "/images/krpacovo-sup.webp",
-      krpacovoSheepMeadow.url,
+      krpacovoSheepMeadow,
       "https://i1.wp.com/www.polianka.sk/wp-content/uploads/2022/02/Polianka_wellness_lowres_004.jpg?fit=1920%2C1280&ssl=1",
       "/images/krpacovo-chata.webp",
     ],
@@ -382,8 +382,8 @@ Veľkosť skupiny je 12 osôb. V cene je zahrnuté ubytovanie s plnou penziou, o
       "/images/blatinka/group.webp",
       "/images/blatinka/interior.webp",
       "/images/blatinka/garden.jpg",
-      blatinkaGallery1.url,
-      blatinkaGalleryFeet.url,
+      blatinkaGallery1,
+      blatinkaGalleryFeet,
     ],
     travelInfo: {
       transportType: "individual",
@@ -442,8 +442,8 @@ Veľkosť skupiny je 12 osôb. V cene je zahrnuté ubytovanie vo vile s bazénom
       "Workshopy – práca so živlom ohňa",
       "Kurátorske výlety a návšteva pútnického miesta Monte Sant'Angelo",
     ],
-    heroImage: apuliaPhoto.url,
-    galleryImages: [apuliaGallery14.url, apuliaGallery6.url, apuliaGallery15.url, apuliaGallery13.url, apuliaGallery19.url, apuliaGallery16.url, apuliaGallery12.url, apuliaGallery11.url, apuliaGallery8.url, apuliaGallery3.url, apuliaGallery20.url],
+    heroImage: apuliaPhoto,
+    galleryImages: [apuliaGallery14, apuliaGallery6, apuliaGallery15, apuliaGallery13, apuliaGallery19, apuliaGallery16, apuliaGallery12, apuliaGallery11, apuliaGallery8, apuliaGallery3, apuliaGallery20],
   },
   {
     id: "india-tiruvannamalai",
@@ -481,24 +481,24 @@ Fascinujúcim paradoxom tohto miesta je, že uprostred všetkého toho ruchu, tr
       "Spoločné večery, rozhovory a zdieľanie",
       "Objavovanie miestnych trhov a indickej kultúry",
     ],
-    heroImage: indiaCoastPhoto.url,
+    heroImage: indiaCoastPhoto,
     galleryImages: [
-      indiaTemplePhoto.url,
-      indiaGallery12.url,
-      indiaGallery11.url,
-      indiaGallery10.url,
-      indiaGallery5.url,
-      indiaGallery4.url,
-      indiaGallery3.url,
-      indiaTempleCelebration.url,
-      indiaGalleryI3.url,
-      indiaGalleryI2.url,
-      indiaTempleCourtyard.url,
-      indiaStoneTemple.url,
-      indiaRamanasramEntrance.url,
-      indiaTempleStatue.url,
+      indiaTemplePhoto,
+      indiaGallery12,
+      indiaGallery11,
+      indiaGallery10,
+      indiaGallery5,
+      indiaGallery4,
+      indiaGallery3,
+      indiaTempleCelebration,
+      indiaGalleryI3,
+      indiaGalleryI2,
+      indiaTempleCourtyard,
+      indiaStoneTemple,
+      indiaRamanasramEntrance,
+      indiaTempleStatue,
     ],
-    galleryTopAnchoredImages: [indiaRamanasramEntrance.url],
+    galleryTopAnchoredImages: [indiaRamanasramEntrance],
   },
 ];
 
